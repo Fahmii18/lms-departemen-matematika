@@ -1,0 +1,987 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"secondary-fixed-dim":"#adc6ff","on-primary":"#ffffff","error-container":"#ffdad6","on-tertiary-fixed-variant":"#3a485b","primary-container":"#1e3a8a","inverse-on-surface":"#eff1f3","surface-container-lowest":"#ffffff","on-background":"#191c1e","surface":"#f7f9fb","on-error-container":"#93000a","on-surface":"#191c1e","surface-variant":"#e0e3e5","surface-container-high":"#e6e8ea","tertiary-fixed-dim":"#b9c7df","on-primary-container":"#90a8ff","tertiary-container":"#334154","on-surface-variant":"#444651","on-secondary-fixed-variant":"#004395","on-secondary":"#ffffff","primary-fixed":"#dce1ff","secondary-container":"#2170e4","on-primary-fixed":"#00164e","on-primary-fixed-variant":"#264191","surface-container":"#eceef0","on-secondary-container":"#fefcff","background":"#f7f9fb","inverse-surface":"#2d3133","on-tertiary-fixed":"#0d1c2e","surface-container-highest":"#e0e3e5","inverse-primary":"#b6c4ff","tertiary":"#1d2b3d","on-tertiary-container":"#9eadc4","outline":"#757682","surface-dim":"#d8dadc","primary":"#00236f","error":"#ba1a1a","secondary":"#0058be","on-secondary-fixed":"#001a42","on-error":"#ffffff","surface-tint":"#4059aa","surface-container-low":"#f2f4f6","outline-variant":"#c5c5d3","surface-bright":"#f7f9fb","primary-fixed-dim":"#b6c4ff","tertiary-fixed":"#d5e3fc","on-tertiary":"#ffffff","secondary-fixed":"#d8e2ff"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-sm":"0.5rem","gutter":"1.5rem","space-xl":"2.5rem","margin":"2rem","gutter-mobile":"1rem","space-xs":"0.25rem","space-lg":"1.5rem","margin-mobile":"1rem","space-md":"1rem"},"fontFamily":{"body-sm":["Inter"],"code-formula":["JetBrains Mono"],"title-sm":["Inter"],"headline-lg":["Inter"],"body-md":["Inter"],"label-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"display":["Inter"],"title-md":["Inter"],"label-sm":["Inter"],"headline-lg-mobile":["Inter"],"headline-md":["Inter"]},"fontSize":{"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"code-formula":["13px",{"lineHeight":"20px","fontWeight":"400"}],"title-sm":["14px",{"lineHeight":"20px","fontWeight":"600"}],"headline-lg":["30px",{"lineHeight":"38px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"display":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}</script></head><body class="bg-background font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between pt-5 pb-6 overflow-y-auto hidden md:flex" id="sidebarDrawer"><div class="flex flex-col"><div class="px-5 pb-5 flex items-center gap-3"><img alt="Brand logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WBeLIzanZiP_WPLsmKX3Jchz5p6doi6Gm0eWFLxF711ezb1GYQ4p5cTSrPnMhMpbIOmKUEBLXJxZP2Fho3OX7YQ3b4Vl1mWO4VbXMfCB91E7UbBi7aN6YEJYf_xmtMklGJV9hbhdyf-wD8RgrhXSHw2qG4W4RMdSCMYeUyexBpjma5p4KTRezAY5XT-UDvgTc6zLSjEjjLExUvvILF5lwPz86aEtzCoL0yeEI-MHcdH11-iggmU0eY-UuP"><div class="flex flex-col"><span class="font-title-sm text-title-sm text-primary leading-tight tracking-tight">LMS Matematika</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">FMIPA • Konsol Admin</span></div></div><div class="px-4 pt-2 pb-1"><div class="px-3 py-1 font-label-sm text-label-sm text-outline tracking-wider uppercase font-semibold">Akademik &amp; Perkuliahan</div></div><nav class="flex flex-col gap-1 px-3" data-active-classes="bg-primary-container text-on-primary font-title-sm rounded-lg shadow-sm"><a class="flex items-center px-3 py-2.5 rounded-lg text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="dashboard-admin" href="#">Dashboard Admin</a><a class="flex items-center px-3 py-2.5 rounded-lg text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="manajemen-pengguna" href="#">Manajemen Pengguna</a><a class="flex items-center px-3 py-2.5 rounded-lg text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="manajemen-mata-kuliah" href="#">Manajemen Mata Kuliah</a><a class="flex items-center px-3 py-2.5 rounded-lg text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="peserta-kuliah" href="#">Peserta Kuliah</a><a class="flex items-center px-3 py-2.5 rounded-lg text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="pengumuman" href="#">Pengumuman</a></nav><div class="px-4 pt-4 pb-1"><div class="px-3 py-1 font-label-sm text-label-sm text-outline tracking-wider uppercase font-semibold">Sistem &amp; Pemeliharaan</div></div><nav class="flex flex-col gap-1 px-3" data-active-classes="bg-primary-container text-on-primary font-title-sm rounded-lg shadow-sm"><a aria-current="page" class="flex items-center px-3 py-2.5 transition-all bg-primary-container text-on-primary font-title-sm rounded-lg shadow-sm" data-path="log-sistem" href="#">Log Sistem</a><a class="flex items-center px-3 py-2.5 rounded-lg text-on-surface-variant font-title-sm text-title-sm hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="pengaturan" href="#">Pengaturan</a></nav></div><div class="px-4 flex flex-col gap-2 pt-6"><div class="p-3 rounded-lg bg-surface-container-low flex flex-col gap-1"><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">verified</span><span class="font-label-sm text-label-sm font-semibold text-primary">Departemen Matematika</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">Sistem Penjaminan Mutu &amp; Akademik v2.4</span></div><div class="flex items-center justify-between px-2 pt-1 text-on-surface-variant"><span class="font-label-sm text-label-sm">© 2025 FMIPA</span><span class="font-code-formula text-code-formula text-[10px] text-outline">GAS-APP-ENGINE</span></div></div></aside><div class="w-full pl-0 md:pl-64 transition-all"><header class="fixed top-0 left-0 md:left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-4 sm:px-6"><div class="flex items-center gap-4"><button id="mobileMenuBtn" aria-label="Menu Sidebar" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high focus:outline-none transition-colors"><span class="material-symbols-outlined text-[24px]">menu</span></button><div class="flex items-center gap-2"><span class="font-title-sm text-title-sm text-primary font-bold">LMS Matematika</span><span class="text-outline font-title-sm">/</span><span class="font-body-sm text-body-sm text-on-surface-variant font-medium">Konsol Administrator</span></div><span class="hidden lg:inline-flex items-center px-2.5 py-1 rounded bg-surface-container font-label-sm text-label-sm text-on-surface font-medium">T.A. 2024/2025 • Semester Genap</span></div><div class="flex items-center gap-3"><div class="hidden md:flex items-center gap-2 px-2.5 py-1 rounded-full bg-surface-container-low"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span></span><span class="font-label-sm text-label-sm text-on-surface font-medium">DB: Terhubung • Spreadsheet Sync Ready</span></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 flex h-2 w-2 rounded-full bg-error"></span></button><div class="h-5 w-[1px] bg-surface-variant mx-1 hidden sm:block"></div><div class="flex items-center gap-3"><div class="flex flex-col text-right hidden sm:flex"><span class="font-title-sm text-title-sm leading-tight text-on-surface font-semibold">Departemen Matematika</span><span class="font-label-sm text-label-sm leading-tight text-outline">Super Administrator</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-background w-full px-4 sm:px-6 lg:px-8 py-6 min-h-screen"><div class="flex flex-col w-full gap-6">
+<!-- Header Section with Metadata & GAS Integration Badges -->
+<div class="flex flex-col gap-4">
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-label-sm font-label-sm bg-primary-container text-on-primary font-semibold tracking-wider uppercase">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+            Audit Trail
+          </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[13px] text-primary">cloud_sync</span>
+            GAS BACKEND CONNECTED
+          </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant font-code-formula">
+            Database Sheet: Logs (ID: 1h9k...fxQ)
+          </span>
+</div>
+<h1 class="text-headline-lg font-headline-lg text-primary tracking-tight">Log Sistem &amp; Audit Trail</h1>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-4xl mt-1">
+          Rekam jejak seluruh aktivitas civitas akademika, perubahan data master, dan transaksi sistem secara real-time yang tersimpan pada basis data Google Sheets tab ‘Logs’.
+        </p>
+</div>
+<!-- Live Sync & GAS Endpoint Badges -->
+<div class="flex flex-col sm:flex-row lg:flex-col items-start lg:items-end gap-2 shrink-0">
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low shadow-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span class="text-label-sm font-label-sm font-semibold text-on-surface">Sinkronisasi Realtime Otomatis</span>
+<span class="text-label-sm font-label-sm text-outline">• Read-Only Security Mode</span>
+</div>
+<div class="flex items-center gap-2 text-label-sm font-code-formula text-outline">
+<span class="px-1.5 py-0.5 bg-surface-container rounded">getSystemLogs()</span>
+<span class="px-1.5 py-0.5 bg-surface-container rounded">exportLogsToCSV()</span>
+<span class="px-1.5 py-0.5 bg-surface-container rounded">filterLogs()</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Top KPI / Summary Cards (4 Bento Cards) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-0 left-0 right-0 h-1 bg-primary"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-outline font-semibold">Total Aktivitas Tercatat</span>
+<span class="text-display font-display text-primary mt-2">14,820</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">description</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 mt-4 pt-3 bg-surface-container-low -mx-5 -mb-5 px-5 py-2.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">trending_up</span>
+<span class="text-label-sm font-label-sm text-on-surface font-medium">+842 transaksi hari ini</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-0 left-0 right-0 h-1 bg-secondary"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-outline font-semibold">Aktivitas Otentikasi (LOGIN)</span>
+<span class="text-display font-display text-on-surface mt-2">3,412</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[22px]">how_to_reg</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 mt-4 pt-3 bg-surface-container-low -mx-5 -mb-5 px-5 py-2.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span class="text-label-sm font-label-sm text-on-surface font-medium">Tingkat keberhasilan 99.4%</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-0 left-0 right-0 h-1 bg-tertiary"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-outline font-semibold">Perubahan Data (CRUD)</span>
+<span class="text-display font-display text-on-surface mt-2">1,295</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-[22px]">database</span>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-4 pt-3 bg-surface-container-low -mx-5 -mb-5 px-5 py-2.5">
+<span class="text-label-sm font-code-formula text-outline tracking-tight">C: 420 | U: 780 | D: 95</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm relative overflow-hidden flex flex-col justify-between">
+<div class="absolute top-0 left-0 right-0 h-1 bg-surface-tint"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm uppercase tracking-wider text-outline font-semibold">Aktivitas Akademik</span>
+<span class="text-display font-display text-primary mt-2">10,113</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">school</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 mt-4 pt-3 bg-surface-container-low -mx-5 -mb-5 px-5 py-2.5">
+<span class="text-label-sm font-label-sm text-on-surface font-medium truncate">SUBMIT: 4.8k • GRADE: 2.1k • ATT: 3.2k</span>
+</div>
+</div>
+</div>
+<!-- Interactive Filters & Search Toolbar -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex flex-col gap-4">
+<!-- Top Row: Search & Action Buttons -->
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-4">
+<!-- Search Input -->
+<div class="relative flex-1 min-w-[280px]">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[20px] text-outline pointer-events-none">search</span>
+<input class="w-full pl-10 pr-4 py-2.5 bg-surface-container-lowest rounded-lg text-body-md font-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-secondary focus:bg-surface shadow-sm transition-all" id="logSearchInput" placeholder="Cari Log ID, User ID, Nama Pengguna, atau kata kunci detail..." type="text">
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex flex-wrap items-center gap-2 shrink-0">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 bg-surface-container rounded-lg text-title-sm font-title-sm text-on-surface hover:bg-surface-container-high transition-colors shadow-sm" id="btnRefreshLogs">
+<span class="material-symbols-outlined text-[18px]" id="refreshIcon">sync</span>
+<span class="">Segarkan Data</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 bg-primary text-on-primary rounded-lg text-title-sm font-title-sm hover:bg-primary-container transition-colors shadow-sm" id="btnExportCSV">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span class="">Ekspor Log (CSV / Sheets)</span>
+</button>
+</div>
+</div>
+<!-- Secondary Filter Bar -->
+<div class="flex flex-wrap items-center justify-between gap-3 pt-3 bg-surface-container-low -mx-5 -mb-5 px-5 py-3 rounded-b-xl">
+<div class="flex flex-wrap items-center gap-3">
+<!-- Action Filter -->
+<div class="flex items-center gap-1.5">
+<span class="text-label-sm font-label-sm font-semibold text-on-surface-variant uppercase tracking-wider">Aksi:</span>
+<select class="py-1.5 pl-2.5 pr-8 bg-surface-container-lowest rounded-lg text-body-sm font-body-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-secondary shadow-sm" id="actionFilterSelect">
+<option value="ALL">Semua Aksi (All Actions)</option>
+<option value="LOGIN">LOGIN</option>
+<option value="CREATE">CREATE</option>
+<option value="UPDATE">UPDATE</option>
+<option value="DELETE">DELETE</option>
+<option value="SUBMIT">SUBMIT</option>
+<option value="GRADE">GRADE</option>
+<option value="ATTENDANCE">ATTENDANCE</option>
+<option value="ANNOUNCEMENT">ANNOUNCEMENT</option>
+</select>
+</div>
+<!-- Module Filter -->
+<div class="flex items-center gap-1.5">
+<span class="text-label-sm font-label-sm font-semibold text-on-surface-variant uppercase tracking-wider">Modul:</span>
+<select class="py-1.5 pl-2.5 pr-8 bg-surface-container-lowest rounded-lg text-body-sm font-body-sm text-on-surface focus:outline-none focus:ring-1 focus:ring-secondary shadow-sm" id="moduleFilterSelect">
+<option value="ALL">Semua Modul</option>
+<option value="Autentikasi">Autentikasi &amp; Akun</option>
+<option value="Manajemen Pengguna">Manajemen Pengguna</option>
+<option value="Manajemen Mata Kuliah">Manajemen Mata Kuliah</option>
+<option value="Peserta Kuliah">Peserta Kuliah (Enrollment)</option>
+<option value="Tugas &amp; Submisi">Tugas &amp; Submisi</option>
+<option value="Penilaian">Penilaian (Grades)</option>
+<option value="Presensi">Presensi &amp; Kehadiran</option>
+<option value="Pengumuman">Pengumuman &amp; Warta</option>
+</select>
+</div>
+<!-- Date Range Filter -->
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1.5 px-3 py-1.5 bg-surface-container-lowest rounded-lg text-body-sm font-body-sm text-on-surface shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-outline">calendar_today</span>
+<span class="">2025-03-20 s.d. 2025-03-27</span>
+</div>
+<div class="hidden md:flex items-center gap-1">
+<button class="px-2 py-1 bg-surface-container-lowest hover:bg-surface-container text-on-surface-variant rounded text-label-sm font-label-sm font-medium transition-colors">Hari Ini</button>
+<button class="px-2 py-1 bg-primary text-on-primary rounded text-label-sm font-label-sm font-medium">7 Hari Terakhir</button>
+<button class="px-2 py-1 bg-surface-container-lowest hover:bg-surface-container text-on-surface-variant rounded text-label-sm font-label-sm font-medium transition-colors">30 Hari Terakhir</button>
+</div>
+</div>
+</div>
+<!-- Sort & Active Status -->
+<div class="flex items-center gap-2 ml-auto">
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[15px]">arrow_downward</span>
+          Urutan: Terbaru ke Terlama (Newest First)
+        </span>
+</div>
+</div>
+</div>
+<!-- Comprehensive System Logs Table (Read-Only) -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="overflow-x-auto w-full -mx-4 px-4 sm:mx-0 sm:px-0">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-outline text-label-sm font-label-sm uppercase tracking-wider h-11">
+<th class="px-4 py-2 font-semibold">Log ID</th>
+<th class="px-4 py-2 font-semibold">User ID &amp; Pelaku</th>
+<th class="px-4 py-2 font-semibold text-center">Aksi</th>
+<th class="px-4 py-2 font-semibold">Modul</th>
+<th class="px-4 py-2 font-semibold">Detail Transaksi</th>
+<th class="px-4 py-2 font-semibold">Waktu Tercatat</th>
+<th class="px-4 py-2 font-semibold text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container text-body-sm font-body-sm text-on-surface" id="logsTableBody">
+<!-- Row 1: SUBMIT -->
+<tr class="hover:bg-surface-container-low/50 transition-colors h-14" data-action="SUBMIT" data-log-id="LOG-2025-09821" data-module="Tugas &amp; Submisi">
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="font-code-formula text-code-formula text-primary font-medium">LOG-2025-09821</span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary text-label-sm font-semibold shrink-0">
+                  AF
+                </div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface leading-tight">Ahmad Fauzi</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-code-formula text-[11px] text-outline">USR-MHS-21067</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-secondary-fixed text-secondary font-medium uppercase">Mahasiswa</span>
+</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-label-sm font-semibold bg-secondary-fixed text-on-secondary-fixed-variant">
+                SUBMIT
+              </span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[15px] text-secondary">assignment_turned_in</span>
+                Tugas &amp; Submisi
+              </span>
+</td>
+<td class="px-4 py-2 max-w-md">
+<p class="truncate text-on-surface" title="Berhasil mengunggah berkas solusi PDF 'Tugas4_Kalkulus_AhmadFauzi.pdf' (3.2 MB) untuk Tugas 4 Teorema Green (MAT201)">
+                Berhasil mengunggah berkas solusi PDF <span class="font-code-formula text-[12px] bg-surface-container px-1 py-0.5 rounded">‘Tugas4_Kalkulus_AhmadFauzi.pdf’</span> (3.2 MB) untuk Tugas 4 Teorema Green (MAT201)
+              </p>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">27 Mar 2025, 23:45:12 WIB</span>
+<span class="text-label-sm text-outline">(2 menit lalu)</span>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-right">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 bg-surface-container hover:bg-surface-container-high rounded text-label-sm font-label-sm text-primary font-medium transition-colors" onclick="openLogModal('LOG-2025-09821')">
+<span class="material-symbols-outlined text-[15px]">visibility</span>
+<span class="">Detail</span>
+</button>
+</td>
+</tr>
+<!-- Row 2: GRADE -->
+<tr class="hover:bg-surface-container-low/50 transition-colors h-14" data-action="GRADE" data-log-id="LOG-2025-09820" data-module="Penilaian">
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="font-code-formula text-code-formula text-primary font-medium">LOG-2025-09820</span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary-fixed flex items-center justify-center text-primary text-label-sm font-semibold shrink-0">
+                  HG
+                </div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface leading-tight">Prof. Hendra Gunawan</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-code-formula text-[11px] text-outline">USR-DOS-104</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-primary-fixed text-primary font-medium uppercase">Dosen</span>
+</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-label-sm font-semibold bg-tertiary-fixed text-on-tertiary-fixed">
+                GRADE
+              </span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[15px] text-primary">grade</span>
+                Penilaian
+              </span>
+</td>
+<td class="px-4 py-2 max-w-md">
+<p class="truncate text-on-surface" title="Memberikan nilai 95/100 dan umpan balik pada pengumpulan SUB-2025-0891 (Ahmad Fauzi) di mata kuliah MAT201">
+                Memberikan nilai <span class="font-semibold text-primary">95/100</span> dan umpan balik pada pengumpulan <span class="font-code-formula text-[12px] bg-surface-container px-1 py-0.5 rounded">SUB-2025-0891</span> (Ahmad Fauzi) di mata kuliah MAT201
+              </p>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">27 Mar 2025, 23:30:05 WIB</span>
+<span class="text-label-sm text-outline">(17 menit lalu)</span>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-right">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 bg-surface-container hover:bg-surface-container-high rounded text-label-sm font-label-sm text-primary font-medium transition-colors" onclick="openLogModal('LOG-2025-09820')">
+<span class="material-symbols-outlined text-[15px]">visibility</span>
+<span class="">Detail</span>
+</button>
+</td>
+</tr>
+<!-- Row 3: ATTENDANCE -->
+<tr class="hover:bg-surface-container-low/50 transition-colors h-14" data-action="ATTENDANCE" data-log-id="LOG-2025-09819" data-module="Presensi">
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="font-code-formula text-code-formula text-primary font-medium">LOG-2025-09819</span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary-fixed flex items-center justify-center text-primary text-label-sm font-semibold shrink-0">
+                  HG
+                </div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface leading-tight">Prof. Hendra Gunawan</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-code-formula text-[11px] text-outline">USR-DOS-104</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-primary-fixed text-primary font-medium uppercase">Dosen</span>
+</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-label-sm font-semibold bg-surface-container-high text-on-surface">
+                ATTENDANCE
+              </span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[15px] text-tertiary">co_present</span>
+                Presensi
+              </span>
+</td>
+<td class="px-4 py-2 max-w-md">
+<p class="truncate text-on-surface" title="Membuka sesi presensi mandiri QR Pertemuan 08 (Kalkulus Multivariabel - R. MIPA-301) masa aktif 15 menit">
+                Membuka sesi presensi mandiri QR Pertemuan 08 (Kalkulus Multivariabel - R. MIPA-301) masa aktif 15 menit
+              </p>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">27 Mar 2025, 21:00:14 WIB</span>
+<span class="text-label-sm text-outline">(2.5 jam lalu)</span>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-right">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 bg-surface-container hover:bg-surface-container-high rounded text-label-sm font-label-sm text-primary font-medium transition-colors" onclick="openLogModal('LOG-2025-09819')">
+<span class="material-symbols-outlined text-[15px]">visibility</span>
+<span class="">Detail</span>
+</button>
+</td>
+</tr>
+<!-- Row 4: ANNOUNCEMENT -->
+<tr class="hover:bg-surface-container-low/50 transition-colors h-14" data-action="ANNOUNCEMENT" data-log-id="LOG-2025-09818" data-module="Pengumuman">
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="font-code-formula text-code-formula text-primary font-medium">LOG-2025-09818</span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-sm font-semibold shrink-0">
+                  AD
+                </div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface leading-tight">Admin Super FMIPA</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-code-formula text-[11px] text-outline">USR-ADM-001</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-primary text-on-primary font-medium uppercase">Admin</span>
+</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-label-sm font-semibold bg-tertiary-fixed-dim text-on-tertiary-container">
+                ANNOUNCEMENT
+              </span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[15px] text-primary">campaign</span>
+                Pengumuman
+              </span>
+</td>
+<td class="px-4 py-2 max-w-md">
+<p class="truncate text-on-surface" title="Menerbitkan warta pengumuman global departemen ANN-2025-001: Perubahan Jadwal Ujian Tengah Semester (UTS)">
+                Menerbitkan warta pengumuman global departemen <span class="font-code-formula text-[12px] bg-surface-container px-1 py-0.5 rounded">ANN-2025-001</span>: Perubahan Jadwal UTS
+              </p>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">27 Mar 2025, 19:15:40 WIB</span>
+<span class="text-label-sm text-outline">(4 jam lalu)</span>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-right">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 bg-surface-container hover:bg-surface-container-high rounded text-label-sm font-label-sm text-primary font-medium transition-colors" onclick="openLogModal('LOG-2025-09818')">
+<span class="material-symbols-outlined text-[15px]">visibility</span>
+<span class="">Detail</span>
+</button>
+</td>
+</tr>
+<!-- Row 5: CREATE -->
+<tr class="hover:bg-surface-container-low/50 transition-colors h-14" data-action="CREATE" data-log-id="LOG-2025-09817" data-module="Manajemen Mata Kuliah">
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="font-code-formula text-code-formula text-primary font-medium">LOG-2025-09817</span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-sm font-semibold shrink-0">
+                  AD
+                </div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface leading-tight">Admin Super FMIPA</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-code-formula text-[11px] text-outline">USR-ADM-001</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-primary text-on-primary font-medium uppercase">Admin</span>
+</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-label-sm font-semibold bg-surface-container-high text-primary">
+                CREATE
+              </span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[15px] text-primary">menu_book</span>
+                Manajemen Mata Kuliah
+              </span>
+</td>
+<td class="px-4 py-2 max-w-md">
+<p class="truncate text-on-surface" title="Menambahkan data mata kuliah baru MAT322 - Persamaan Diferensial Parsial (3 SKS, Kelas A &amp; B)">
+                Menambahkan data mata kuliah baru <span class="font-semibold text-primary">MAT322 - Persamaan Diferensial Parsial</span> (3 SKS, Kelas A &amp; B)
+              </p>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">27 Mar 2025, 16:22:08 WIB</span>
+<span class="text-label-sm text-outline">(7 jam lalu)</span>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-right">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 bg-surface-container hover:bg-surface-container-high rounded text-label-sm font-label-sm text-primary font-medium transition-colors" onclick="openLogModal('LOG-2025-09817')">
+<span class="material-symbols-outlined text-[15px]">visibility</span>
+<span class="">Detail</span>
+</button>
+</td>
+</tr>
+<!-- Row 6: UPDATE -->
+<tr class="hover:bg-surface-container-low/50 transition-colors h-14" data-action="UPDATE" data-log-id="LOG-2025-09816" data-module="Tugas &amp; Submisi">
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="font-code-formula text-code-formula text-primary font-medium">LOG-2025-09816</span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary-fixed flex items-center justify-center text-primary text-label-sm font-semibold shrink-0">
+                  HA
+                </div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface leading-tight">Dr. Hilda Assiyatun</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-code-formula text-[11px] text-outline">USR-DOS-108</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-primary-fixed text-primary font-medium uppercase">Dosen</span>
+</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-label-sm font-semibold bg-surface-container-highest text-on-surface">
+                UPDATE
+              </span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[15px] text-secondary">assignment</span>
+                Tugas &amp; Submisi
+              </span>
+</td>
+<td class="px-4 py-2 max-w-md">
+<p class="truncate text-on-surface" title="Memperbarui batas waktu (Due Date) Tugas 2 Analisis Real I (MAT304) menjadi 28 Maret 2025 23:59 WIB">
+                Memperbarui batas waktu (Due Date) Tugas 2 Analisis Real I (MAT304) menjadi 28 Maret 2025 23:59 WIB
+              </p>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">27 Mar 2025, 14:10:33 WIB</span>
+<span class="text-label-sm text-outline">(9 jam lalu)</span>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-right">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 bg-surface-container hover:bg-surface-container-high rounded text-label-sm font-label-sm text-primary font-medium transition-colors" onclick="openLogModal('LOG-2025-09816')">
+<span class="material-symbols-outlined text-[15px]">visibility</span>
+<span class="">Detail</span>
+</button>
+</td>
+</tr>
+<!-- Row 7: DELETE -->
+<tr class="hover:bg-surface-container-low/50 transition-colors h-14" data-action="DELETE" data-log-id="LOG-2025-09815" data-module="Manajemen Pengguna">
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="font-code-formula text-code-formula text-primary font-medium">LOG-2025-09815</span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-sm font-semibold shrink-0">
+                  AD
+                </div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface leading-tight">Admin Super FMIPA</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-code-formula text-[11px] text-outline">USR-ADM-001</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-primary text-on-primary font-medium uppercase">Admin</span>
+</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-label-sm font-semibold bg-error-container text-on-error-container">
+                DELETE
+              </span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[15px] text-error">manage_accounts</span>
+                Manajemen Pengguna
+              </span>
+</td>
+<td class="px-4 py-2 max-w-md">
+<p class="truncate text-on-surface" title="Menghapus akun pengguna tidak aktif USR-MHS-190422 (Alumni 2019) dari tabel Users Google Sheets">
+                Menghapus akun pengguna tidak aktif <span class="font-code-formula text-[12px] bg-surface-container px-1 py-0.5 rounded">USR-MHS-190422</span> (Alumni 2019) dari tabel Users
+              </p>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">27 Mar 2025, 11:05:19 WIB</span>
+<span class="text-label-sm text-outline">(12 jam lalu)</span>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-right">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 bg-surface-container hover:bg-surface-container-high rounded text-label-sm font-label-sm text-primary font-medium transition-colors" onclick="openLogModal('LOG-2025-09815')">
+<span class="material-symbols-outlined text-[15px]">visibility</span>
+<span class="">Detail</span>
+</button>
+</td>
+</tr>
+<!-- Row 8: LOGIN -->
+<tr class="hover:bg-surface-container-low/50 transition-colors h-14" data-action="LOGIN" data-log-id="LOG-2025-09814" data-module="Autentikasi">
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="font-code-formula text-code-formula text-primary font-medium">LOG-2025-09814</span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary text-label-sm font-semibold shrink-0">
+                  MS
+                </div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface leading-tight">Maya Safitri</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-code-formula text-[11px] text-outline">USR-MHS-23069</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-secondary-fixed text-secondary font-medium uppercase">Mahasiswa</span>
+</div>
+</div>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-center">
+<span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-label-sm font-semibold bg-surface-container-high text-secondary">
+                LOGIN
+              </span>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<span class="inline-flex items-center gap-1 text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[15px] text-secondary">lock_open</span>
+                Autentikasi
+              </span>
+</td>
+<td class="px-4 py-2 max-w-md">
+<p class="truncate text-on-surface" title="Autentikasi sukses via Single Sign-On SSO FMIPA (IP: 167.205.22.45, User-Agent: Mozilla/5.0 Mac OS)">
+                Autentikasi sukses via Single Sign-On SSO FMIPA (IP: 167.205.22.45, User-Agent: Mozilla/5.0 Mac OS)
+              </p>
+</td>
+<td class="px-4 py-2 whitespace-nowrap">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">27 Mar 2025, 08:12:02 WIB</span>
+<span class="text-label-sm text-outline">(15 jam lalu)</span>
+</div>
+</td>
+<td class="px-4 py-2 whitespace-nowrap text-right">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 bg-surface-container hover:bg-surface-container-high rounded text-label-sm font-label-sm text-primary font-medium transition-colors" onclick="openLogModal('LOG-2025-09814')">
+<span class="material-symbols-outlined text-[15px]">visibility</span>
+<span class="">Detail</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination & Row Per Page Controls -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-3 px-4 sm:px-5 py-3.5 bg-surface-container-low border-t-0">
+<div class="flex items-center gap-2">
+<span class="text-body-sm font-body-sm text-on-surface-variant">
+          Menampilkan <span class="font-semibold text-on-surface">1 - 8</span> dari <span class="font-semibold text-on-surface">14,820</span> log aktivitas
+        </span>
+<div class="h-4 w-[1px] bg-surface-variant mx-1 hidden sm:block"></div>
+<div class="flex items-center gap-1.5">
+<span class="text-label-sm font-label-sm text-outline">Tampilkan:</span>
+<select class="py-1 px-2 bg-surface-container-lowest rounded text-label-sm font-label-sm text-on-surface focus:outline-none">
+<option>10</option>
+<option>25</option>
+<option>50</option>
+<option>100</option>
+</select>
+<span class="text-label-sm font-label-sm text-outline">baris</span>
+</div>
+</div>
+<!-- Pagination Buttons -->
+<div class="flex items-center gap-1">
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container text-label-sm font-label-sm font-medium transition-colors disabled:opacity-40" disabled="">
+          Pertama
+        </button>
+<button class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container text-label-sm font-label-sm font-medium transition-colors disabled:opacity-40" disabled="">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+<button class="px-3 py-1 rounded bg-primary text-on-primary text-label-sm font-label-sm font-semibold">
+          1
+        </button>
+<button class="px-3 py-1 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container text-label-sm font-label-sm font-medium transition-colors">
+          2
+        </button>
+<button class="px-3 py-1 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container text-label-sm font-label-sm font-medium transition-colors">
+          3
+        </button>
+<span class="px-1 text-outline">...</span>
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container text-label-sm font-label-sm font-medium transition-colors">
+          1853
+        </button>
+<button class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container text-label-sm font-label-sm font-medium transition-colors">
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container text-label-sm font-label-sm font-medium transition-colors">
+          Terakhir
+        </button>
+</div>
+</div>
+</div>
+<!-- Security Compliance & WORM Notice Banner -->
+<div class="bg-surface-container-low rounded-xl p-4 flex items-start gap-3 shadow-sm">
+<span class="material-symbols-outlined text-[24px] text-primary shrink-0 mt-0.5">verified_user</span>
+<div class="flex flex-col gap-1">
+<span class="font-title-sm text-title-sm text-primary font-semibold">Kebijakan Audit Keamanan Sistem &amp; Integritas Data Akademik</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+        Seluruh entri log dihasilkan secara otomatis oleh Google Apps Script <code class="font-code-formula text-[12px] bg-surface-container px-1 py-0.5 rounded text-primary">doPost</code> / <code class="font-code-formula text-[12px] bg-surface-container px-1 py-0.5 rounded text-primary">doGet</code> trigger dan bersifat append-only (WORM - Write Once, Read Many). Administrator tidak memiliki akses modifikasi atau penghapusan catatan log individual demi menjaga integritas dan akuntabilitas data akademik FMIPA.
+      </p>
+</div>
+</div>
+<!-- Detailed Log Inspector Modal (Fixed Dialog) -->
+<div id="sidebarBackdrop" class="fixed inset-0 bg-black/40 z-40 hidden md:hidden transition-opacity" onclick="toggleSidebarDrawer()"></div><div class="fixed inset-0 z-50 bg-black/40 backdrop-blur-sm hidden items-center justify-center p-4" id="logDetailModal">
+<div class="bg-surface-container-lowest rounded-xl max-w-2xl w-full max-w-full m-3 max-h-[90vh] shadow-2xl overflow-hidden flex flex-col">
+<!-- Modal Header -->
+<div class="px-6 py-4 bg-primary text-on-primary flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">manage_search</span>
+<span class="font-title-md text-title-md font-semibold tracking-tight" id="modalTitle">Detail Log Audit Sistem #LOG-2025-09821</span>
+</div>
+<button class="p-1 rounded hover:bg-primary-container text-on-primary transition-colors" onclick="closeLogModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Modal Body (Scrollable) -->
+<div class="p-4 sm:p-6 overflow-y-auto flex flex-col gap-4 sm:gap-5">
+<!-- Status Ribbon -->
+<div class="flex items-center justify-between px-3 py-2 rounded-lg bg-surface-container-low">
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm text-primary font-semibold">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+            Status: Read-Only Record (GAS Sheets Immutable)
+          </span>
+<span class="text-label-sm font-label-sm text-outline" id="modalTimestampRelative">Tercatat: 27 Mar 2025, 23:45:12 WIB</span>
+</div>
+<!-- Key Metadata Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex flex-col gap-0.5">
+<span class="text-label-sm font-label-sm text-outline uppercase font-semibold">Log ID</span>
+<span class="font-code-formula text-code-formula text-primary font-semibold" id="modalLogId">LOG-2025-09821</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="text-label-sm font-label-sm text-outline uppercase font-semibold">Timestamp ISO (Server GAS)</span>
+<span class="font-code-formula text-code-formula text-on-surface" id="modalTimestampISO">2025-03-27T23:45:12.482+07:00</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="text-label-sm font-label-sm text-outline uppercase font-semibold">User ID &amp; Nama Pelaku</span>
+<span class="font-title-sm text-title-sm text-on-surface font-semibold" id="modalUserDetail">USR-MHS-21067 • Ahmad Fauzi (S1 Matematika)</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="text-label-sm font-label-sm text-outline uppercase font-semibold">IP Address &amp; Jaringan</span>
+<span class="font-code-formula text-code-formula text-on-surface" id="modalIpAddress">167.205.10.128 (Jaringan Kampus FMIPA)</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="text-label-sm font-label-sm text-outline uppercase font-semibold">Aksi &amp; Modul</span>
+<span class="font-body-md text-body-md text-on-surface" id="modalActionModule">SUBMIT • Modul Tugas &amp; Pengumpulan</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="text-label-sm font-label-sm text-outline uppercase font-semibold">Target Objek ID</span>
+<span class="font-code-formula text-code-formula text-secondary font-medium" id="modalTargetId">ASG-MAT201-004 (Tugas 4: Teorema Green)</span>
+</div>
+</div>
+<!-- Raw Payload JSON Box -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="text-label-sm font-label-sm text-outline uppercase font-semibold">Payload / Raw Data JSON</span>
+<button class="inline-flex items-center gap-1 text-label-sm font-label-sm text-primary hover:text-secondary font-medium transition-colors" onclick="copyPayload()">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span id="copyText" class="">Salin JSON</span>
+</button>
+</div>
+<div class="overflow-x-auto w-full -mx-4 px-4 sm:mx-0 sm:px-0">
+<pre class="font-code-formula text-[12px] text-on-surface leading-relaxed whitespace-pre-wrap" id="modalJsonPayload">{
+  "action": "SUBMIT",
+  "course_id": "MAT201",
+  "assignment_id": "ASG-MAT201-004",
+  "file_name": "Tugas4_Kalkulus_AhmadFauzi.pdf",
+  "file_size_kb": 3280,
+  "file_url": "https://drive.google.com/open?id=1AbCdEfgHiJkLmNoPqRsTuVwXyZ",
+  "submission_status": "SUBMITTED",
+  "is_late": false,
+  "client_meta": {
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",
+    "screen_resolution": "1920x1080"
+  }
+}</pre>
+</div>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="px-6 py-3 bg-surface-container-low flex items-center justify-between">
+<span class="text-label-sm font-label-sm text-outline">FMIPA • Log Engine v2.4</span>
+<div class="flex items-center gap-2">
+<button class="px-4 py-2 bg-surface-container hover:bg-surface-container-high rounded-lg text-title-sm font-title-sm text-on-surface transition-colors" onclick="closeLogModal()">
+            Tutup Pratinjau
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Mock detailed records for the Inspector Modal
+  const logRecordsData = {
+    'LOG-2025-09821': {
+      title: 'Detail Log Audit Sistem #LOG-2025-09821',
+      id: 'LOG-2025-09821',
+      iso: '2025-03-27T23:45:12.482+07:00 (Waktu Server GAS)',
+      user: 'USR-MHS-21067 • Ahmad Fauzi (S1 Matematika)',
+      ip: '167.205.10.128 (Jaringan Kampus FMIPA)',
+      actionModule: 'SUBMIT • Modul Tugas & Pengumpulan',
+      target: 'ASG-MAT201-004 (Tugas 4: Teorema Green)',
+      timeRel: 'Tercatat: 27 Mar 2025, 23:45:12 WIB',
+      json: JSON.stringify({
+        action: "SUBMIT",
+        course_id: "MAT201",
+        assignment_id: "ASG-MAT201-004",
+        file_name: "Tugas4_Kalkulus_AhmadFauzi.pdf",
+        file_size_kb: 3280,
+        file_url: "https://drive.google.com/open?id=1AbCdEfgHiJkLmNoPqRsTuVwXyZ",
+        submission_status: "SUBMITTED",
+        is_late: false,
+        client_meta: {
+          user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",
+          screen_resolution: "1920x1080"
+        }
+      }, null, 2)
+    },
+    'LOG-2025-09820': {
+      title: 'Detail Log Audit Sistem #LOG-2025-09820',
+      id: 'LOG-2025-09820',
+      iso: '2025-03-27T23:30:05.104+07:00 (Waktu Server GAS)',
+      user: 'USR-DOS-104 • Prof. Hendra Gunawan (Dosen)',
+      ip: '167.205.20.14 (Ruang Dosen Gedung Labtek III)',
+      actionModule: 'GRADE • Modul Penilaian',
+      target: 'SUB-2025-0891 (Submisi Ahmad Fauzi)',
+      timeRel: 'Tercatat: 27 Mar 2025, 23:30:05 WIB',
+      json: JSON.stringify({
+        action: "GRADE",
+        course_id: "MAT201",
+        submission_id: "SUB-2025-0891",
+        score: 95,
+        max_score: 100,
+        feedback: "Pembuktian keterdiferensialan fungsi sangat presisi dan teliti. Pertahankan kualitas analisis langkah integrasi ganda.",
+        graded_by: "USR-DOS-104"
+      }, null, 2)
+    },
+    'LOG-2025-09819': {
+      title: 'Detail Log Audit Sistem #LOG-2025-09819',
+      id: 'LOG-2025-09819',
+      iso: '2025-03-27T21:00:14.912+07:00 (Waktu Server GAS)',
+      user: 'USR-DOS-104 • Prof. Hendra Gunawan (Dosen)',
+      ip: '167.205.20.14 (Wi-Fi MIPA-Edu)',
+      actionModule: 'ATTENDANCE • Modul Presensi',
+      target: 'SES-MAT201-P08 (Pertemuan 08 Kalkulus)',
+      timeRel: 'Tercatat: 27 Mar 2025, 21:00:14 WIB',
+      json: JSON.stringify({
+        action: "ATTENDANCE_SESSION_OPEN",
+        course_id: "MAT201",
+        session_no: 8,
+        room: "R. MIPA-301",
+        token_active_duration_minutes: 15,
+        qr_dynamic: true,
+        geo_fence_radius_meters: 60
+      }, null, 2)
+    },
+    'LOG-2025-09818': {
+      title: 'Detail Log Audit Sistem #LOG-2025-09818',
+      id: 'LOG-2025-09818',
+      iso: '2025-03-27T19:15:40.002+07:00 (Waktu Server GAS)',
+      user: 'USR-ADM-001 • Admin Super FMIPA',
+      ip: '167.205.1.5 (Gedung Rektorat/Admin TU)',
+      actionModule: 'ANNOUNCEMENT • Modul Pengumuman',
+      target: 'ANN-2025-001 (Perubahan Jadwal UTS)',
+      timeRel: 'Tercatat: 27 Mar 2025, 19:15:40 WIB',
+      json: JSON.stringify({
+        action: "ANNOUNCEMENT_PUBLISH",
+        announcement_id: "ANN-2025-001",
+        title: "Perubahan Jadwal Ujian Tengah Semester (UTS)",
+        target_audience: ["ALL_STUDENTS", "ALL_FACULTY"],
+        send_email_digest: true,
+        push_notification: true
+      }, null, 2)
+    },
+    'LOG-2025-09817': {
+      title: 'Detail Log Audit Sistem #LOG-2025-09817',
+      id: 'LOG-2025-09817',
+      iso: '2025-03-27T16:22:08.551+07:00 (Waktu Server GAS)',
+      user: 'USR-ADM-001 • Admin Super FMIPA',
+      ip: '167.205.1.5 (Admin TU FMIPA)',
+      actionModule: 'CREATE • Modul Manajemen Mata Kuliah',
+      target: 'CRS-MAT322 (Persamaan Diferensial Parsial)',
+      timeRel: 'Tercatat: 27 Mar 2025, 16:22:08 WIB',
+      json: JSON.stringify({
+        action: "CREATE_COURSE",
+        course_code: "MAT322",
+        course_name: "Persamaan Diferensial Parsial",
+        credits_sks: 3,
+        classes: ["A", "B"],
+        prerequisites: ["MAT201", "MAT202"],
+        department: "Matematika Murni"
+      }, null, 2)
+    },
+    'LOG-2025-09816': {
+      title: 'Detail Log Audit Sistem #LOG-2025-09816',
+      id: 'LOG-2025-09816',
+      iso: '2025-03-27T14:10:33.220+07:00 (Waktu Server GAS)',
+      user: 'USR-DOS-108 • Dr. Hilda Assiyatun (Dosen)',
+      ip: '182.253.110.89 (Indihome / Remote)',
+      actionModule: 'UPDATE • Modul Tugas & Submisi',
+      target: 'ASG-MAT304-002 (Tugas 2 Analisis Real I)',
+      timeRel: 'Tercatat: 27 Mar 2025, 14:10:33 WIB',
+      json: JSON.stringify({
+        action: "UPDATE_ASSIGNMENT_DUE_DATE",
+        assignment_id: "ASG-MAT304-002",
+        course_id: "MAT304",
+        previous_due_date: "2025-03-27T23:59:00+07:00",
+        new_due_date: "2025-03-28T23:59:00+07:00",
+        extension_reason: "Permintaan perwakilan kelas terkait praktikum komputasi berbarengan"
+      }, null, 2)
+    },
+    'LOG-2025-09815': {
+      title: 'Detail Log Audit Sistem #LOG-2025-09815',
+      id: 'LOG-2025-09815',
+      iso: '2025-03-27T11:05:19.814+07:00 (Waktu Server GAS)',
+      user: 'USR-ADM-001 • Admin Super FMIPA',
+      ip: '167.205.1.5 (Admin TU FMIPA)',
+      actionModule: 'DELETE • Modul Manajemen Pengguna',
+      target: 'USR-MHS-190422 (Alumni 2019)',
+      timeRel: 'Tercatat: 27 Mar 2025, 11:05:19 WIB',
+      json: JSON.stringify({
+        action: "DELETE_USER",
+        user_id: "USR-MHS-190422",
+        cohort: 2019,
+        status_academic: "LULUS_ALUMNI",
+        reason: "Arsip berkas akun alumni telah dialihkan ke database repository wisudawan",
+        purged_from_sheets: "Users"
+      }, null, 2)
+    },
+    'LOG-2025-09814': {
+      title: 'Detail Log Audit Sistem #LOG-2025-09814',
+      id: 'LOG-2025-09814',
+      iso: '2025-03-27T08:12:02.128+07:00 (Waktu Server GAS)',
+      user: 'USR-MHS-23069 • Maya Safitri (S1 Matematika)',
+      ip: '167.205.22.45 (Laboratorium Komputasi FMIPA)',
+      actionModule: 'LOGIN • Modul Autentikasi',
+      target: 'SESSION-AUTH-20250327-081202',
+      timeRel: 'Tercatat: 27 Mar 2025, 08:12:02 WIB',
+      json: JSON.stringify({
+        action: "LOGIN",
+        auth_protocol: "SAML_SSO",
+        provider: "ITB_FMIPA_AUTH_GATEWAY",
+        ip_v4: "167.205.22.45",
+        user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+        login_status: "SUCCESS"
+      }, null, 2)
+    }
+  };
+
+  function openLogModal(logId) {
+    const data = logRecordsData[logId];
+    if (!data) return;
+
+    document.getElementById('modalTitle').textContent = data.title;
+    document.getElementById('modalLogId').textContent = data.id;
+    document.getElementById('modalTimestampISO').textContent = data.iso;
+    document.getElementById('modalUserDetail').textContent = data.user;
+    document.getElementById('modalIpAddress').textContent = data.ip;
+    document.getElementById('modalActionModule').textContent = data.actionModule;
+    document.getElementById('modalTargetId').textContent = data.target;
+    document.getElementById('modalTimestampRelative').textContent = data.timeRel;
+    document.getElementById('modalJsonPayload').textContent = data.json;
+
+    const modal = document.getElementById('logDetailModal');
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+  }
+
+  function closeLogModal() {
+    const modal = document.getElementById('logDetailModal');
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    document.getElementById('copyText').textContent = 'Salin JSON';
+  }
+
+  function copyPayload() {
+    const payloadText = document.getElementById('modalJsonPayload').textContent;
+    navigator.clipboard.writeText(payloadText).then(() => {
+      document.getElementById('copyText').textContent = 'Tersalin!';
+      setTimeout(() => {
+        document.getElementById('copyText').textContent = 'Salin JSON';
+      }, 2000);
+    });
+  }
+
+  // Live filter interaction logic
+  const searchInput = document.getElementById('logSearchInput');
+  const actionSelect = document.getElementById('actionFilterSelect');
+  const moduleSelect = document.getElementById('moduleFilterSelect');
+  const tableRows = document.querySelectorAll('#logsTableBody tr');
+
+  function filterTable() {
+    const term = (searchInput.value || '').toLowerCase();
+    const action = actionSelect.value;
+    const mod = moduleSelect.value;
+
+    tableRows.forEach(row => {
+      const text = row.textContent.toLowerCase();
+      const rowAction = row.getAttribute('data-action');
+      const rowModule = row.getAttribute('data-module');
+
+      const matchesSearch = !term || text.includes(term);
+      const matchesAction = (action === 'ALL') || (rowAction === action);
+      const matchesModule = (mod === 'ALL') || (rowModule && rowModule.includes(mod));
+
+      if (matchesSearch && matchesAction && matchesModule) {
+        row.style.display = '';
+      } else {
+        row.style.display = 'none';
+      }
+    });
+  }
+
+  searchInput.addEventListener('input', filterTable);
+  actionSelect.addEventListener('change', filterTable);
+  moduleSelect.addEventListener('change', filterTable);
+
+  // Refresh feedback animation
+  document.getElementById('btnRefreshLogs').addEventListener('click', function() {
+    const icon = document.getElementById('refreshIcon');
+    icon.classList.add('animate-spin');
+    setTimeout(() => {
+      icon.classList.remove('animate-spin');
+    }, 800);
+  });
+
+  // Export CSV mock trigger
+  document.getElementById('btnExportCSV').addEventListener('click', function() {
+    alert('Mengekspor seluruh catatan audit log ke file CSV via Google Apps Script Spreadsheet API...');
+  });
+
+  // Modal click backdrop to dismiss
+  document.getElementById('logDetailModal').addEventListener('click', function(e) {
+    if (e.target === this) {
+      closeLogModal();
+    }
+  });
+</script></main></div>
+
+<script>function toggleSidebarDrawer(){var drawer=document.getElementById('sidebarDrawer');var backdrop=document.getElementById('sidebarBackdrop');if(drawer.classList.contains('hidden')){drawer.classList.remove('hidden');backdrop.classList.remove('hidden');}else{drawer.classList.add('hidden');backdrop.classList.add('hidden');}}var mobileBtn=document.getElementById('mobileMenuBtn');if(mobileBtn){mobileBtn.addEventListener('click',toggleSidebarDrawer);}</script></body></html>

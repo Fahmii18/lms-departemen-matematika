@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline":"#757682","on-surface":"#191c1e","primary-fixed":"#dce1ff","tertiary":"#1d2b3d","surface-container-low":"#f2f4f6","on-secondary-fixed-variant":"#004395","error":"#ba1a1a","secondary-container":"#2170e4","error-container":"#ffdad6","surface-bright":"#f7f9fb","surface-tint":"#4059aa","inverse-primary":"#b6c4ff","on-tertiary-container":"#9eadc4","on-secondary":"#ffffff","surface-dim":"#d8dadc","surface-variant":"#e0e3e5","on-background":"#191c1e","inverse-on-surface":"#eff1f3","on-tertiary-fixed-variant":"#3a485b","secondary-fixed":"#d8e2ff","surface-container-highest":"#e0e3e5","on-primary-fixed":"#00164e","secondary-fixed-dim":"#adc6ff","on-error":"#ffffff","surface-container-lowest":"#ffffff","on-primary-fixed-variant":"#264191","outline-variant":"#c5c5d3","surface":"#f7f9fb","primary-container":"#1e3a8a","tertiary-fixed":"#d5e3fc","on-tertiary":"#ffffff","on-tertiary-fixed":"#0d1c2e","on-surface-variant":"#444651","on-primary-container":"#90a8ff","tertiary-fixed-dim":"#b9c7df","on-secondary-container":"#fefcff","on-secondary-fixed":"#001a42","on-primary":"#ffffff","primary":"#00236f","background":"#f7f9fb","tertiary-container":"#334154","secondary":"#0058be","surface-container-high":"#e6e8ea","primary-fixed-dim":"#b6c4ff","surface-container":"#eceef0","inverse-surface":"#2d3133","on-error-container":"#93000a"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"margin-mobile":"1rem","gutter-mobile":"1rem","margin":"2rem","space-sm":"0.5rem","space-lg":"1.5rem","space-xl":"2.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-md":"1rem"},"fontFamily":{"headline-sm":["Inter"],"body-lg":["Inter"],"body-sm":["Inter"],"display":["Inter"],"title-sm":["Inter"],"code-formula":["JetBrains Mono"],"title-md":["Inter"],"headline-lg-mobile":["Inter"],"label-md":["Inter"],"label-sm":["Inter"],"headline-md":["Inter"],"body-md":["Inter"],"headline-lg":["Inter"]},"fontSize":{"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"title-sm":["14px",{"lineHeight":"20px","fontWeight":"600"}],"code-formula":["13px",{"lineHeight":"20px","fontWeight":"400"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"headline-lg":["30px",{"lineHeight":"38px","letterSpacing":"-0.015em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest z-50 flex flex-col shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-md flex items-center gap-space-sm bg-surface-container-lowest border-b border-surface-container-high"><img alt="Brand logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WBeLIzanZiP_WPLsmKX3Jchz5p6doi6Gm0eWFLxF711ezb1GYQ4p5cTSrPnMhMpbIOmKUEBLXJxZP2Fho3OX7YQ3b4Vl1mWO4VbXMfCB91E7UbBi7aN6YEJYf_xmtMklGJV9hbhdyf-wD8RgrhXSHw2qG4W4RMdSCMYeUyexBpjma5p4KTRezAY5XT-UDvgTc6zLSjEjjLExUvvILF5lwPz86aEtzCoL0yeEI-MHcdH11-iggmU0eY-UuP"/><div class="flex flex-col"><span class="font-title-sm text-title-sm text-primary leading-tight font-bold tracking-tight">LMS Matematika</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">FMIPA • Portal Dosen</span></div></div><div class="px-space-md py-space-sm bg-surface-container-low"><div class="flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[16px] text-secondary">school</span><span class="font-label-md text-label-md font-semibold text-on-surface">Departemen Matematika</span></div><p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 truncate">KK Analisis &amp; Geometri</p></div><nav class="flex-1 px-space-sm py-space-md space-y-1 overflow-y-auto" data-active-classes="bg-primary-container text-on-primary font-semibold rounded-lg shadow-sm"><div class="px-space-sm pb-1 pt-0"><span class="font-label-sm text-label-sm font-semibold tracking-wider text-outline uppercase">Menu Utama</span></div><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="dashboard-dosen-lms-matematika" href="#">Dashboard</a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="lecturer-course-detail" href="#">Mata Kuliah Saya</a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="materi" href="#">Materi</a><div class="px-space-sm pt-space-sm pb-1"><span class="font-label-sm text-label-sm font-semibold tracking-wider text-outline uppercase">Akademik &amp; Evaluasi</span></div><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="tugas" href="#">Tugas</a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="pengumpulan" href="#">Pengumpulan</a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="penilaian" href="#">Penilaian</a><a aria-current="page" class="flex items-center px-space-sm py-2 transition-colors bg-primary-container text-on-primary font-semibold rounded-lg shadow-sm" data-path="presensi" href="#">Presensi</a><div class="px-space-sm pt-space-sm pb-1"><span class="font-label-sm text-label-sm font-semibold tracking-wider text-outline uppercase">Komunikasi &amp; Akun</span></div><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="pengumuman" href="#">Pengumuman</a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="profil" href="#">Profil</a></nav><div class="p-space-sm bg-surface-container-low border-t border-surface-container-high"><div class="flex items-center gap-space-xs"><span class="inline-block w-2 h-2 rounded-full bg-emerald-600"></span><span class="font-label-sm text-label-sm font-semibold text-on-surface">Google Sheets Sync Ready</span></div><div class="font-code-formula text-code-formula text-on-surface-variant mt-0.5">Spreadsheet Terhubung • v3.4.2</div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded-lg"><span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span><span class="font-label-md text-label-md font-semibold text-on-surface">T.A. 2024/2025 • Semester Genap</span></div><div class="hidden xl:flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-lg border border-surface-container-high"><span class="material-symbols-outlined text-[16px] text-emerald-700">sync</span><span class="font-label-sm text-label-sm text-on-surface font-semibold">Google Sheets Sync Ready</span></div></div><div class="flex items-center gap-space-md"><button aria-label="Notifikasi" class="relative p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><div class="h-7 w-[1px] bg-outline-variant"></div><div class="flex items-center gap-space-sm pl-1"><div class="flex flex-col text-right hidden sm:flex"><span class="font-title-sm text-title-sm text-on-surface leading-tight font-semibold">Prof. Dr. Hendra Gunawan, M.Sc.</span><span class="font-label-sm text-label-sm text-on-surface-variant">NIP. 197804122003121002 • Dosen Tetap</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-on-surface-variant text-[18px] cursor-pointer">arrow_drop_down</span></div></div></header><main class="relative pt-16 bg-surface min-h-[calc(100vh-64px)] w-full px-space-lg py-space-lg"><div class="flex flex-col w-full">
+<!-- BREADCRUMB & HEADER -->
+<div class="flex flex-col gap-space-xs pb-space-md">
+<div class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="hover:text-primary cursor-pointer transition-colors">LMS Matematika</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="hover:text-primary cursor-pointer transition-colors">Kelola Akademik</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="font-semibold text-on-surface">Presensi &amp; Kehadiran Mahasiswa</span>
+</div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md pt-space-xs">
+<div class="flex flex-col gap-1 max-w-3xl">
+<div class="flex items-center gap-space-sm flex-wrap">
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">Presensi &amp; Kehadiran Kuliah</h1>
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-2.5 py-0.5 rounded-full font-semibold uppercase tracking-wider">
+            Semester Genap 2024/2025
+          </span>
+<span class="bg-surface-container-high text-on-surface-variant font-code-formula text-code-formula px-2 py-0.5 rounded">
+            MAT201
+          </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Pencatatan sesi tatap muka, verifikasi dispensasi &amp; surat sakit, kalkulasi ambang batas kehadiran (minimal 75% syarat UAS), dan sinkronisasi berkas Google Sheets.
+        </p>
+</div>
+<!-- Action Cluster -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Role toggle -->
+<div class="bg-surface-container-high p-1 rounded-lg flex items-center shadow-inner">
+<button class="px-3 py-1.5 rounded-md font-label-md text-label-md font-semibold transition-all bg-surface-container-lowest text-primary shadow-sm" id="btnRoleLecturer" onclick="switchRole('lecturer')">
+            Mode Dosen (Kelola)
+          </button>
+<button class="px-3 py-1.5 rounded-md font-label-md text-label-md font-semibold transition-all text-on-surface-variant hover:text-on-surface" id="btnRoleStudent" onclick="switchRole('student')">
+            Pratinjau Mahasiswa
+          </button>
+</div>
+<!-- Secondary Sync Button -->
+<button class="flex items-center gap-1.5 px-3.5 py-2 bg-surface-container-lowest text-on-surface hover:bg-surface-container text-body-sm font-semibold rounded-lg shadow-sm transition-all" id="syncBtn" onclick="triggerGASync()">
+<span class="material-symbols-outlined text-[18px] text-secondary" id="syncIcon">sync</span>
+<span>Sinkronisasi Sheets</span>
+</button>
+<!-- Primary Action -->
+<button class="flex items-center gap-1.5 px-4 py-2 bg-primary text-on-primary hover:bg-primary-container text-body-sm font-semibold rounded-lg shadow-sm transition-all" onclick="openModal('newSessionModal')">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>+ Buka Presensi Sesi Baru</span>
+</button>
+</div>
+</div>
+</div>
+<!-- GOOGLE APPS SCRIPT / SHEETS INTEGRATION INFO BAR -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md mb-space-lg shadow-sm flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md flex-wrap">
+<div class="flex items-center gap-2 bg-emerald-50 text-emerald-800 px-3 py-1.5 rounded-full font-label-sm text-label-sm font-bold tracking-wide uppercase">
+<span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
+        GAS BACKEND CONNECTED
+      </div>
+<div class="h-4 w-[1px] bg-outline-variant hidden sm:block"></div>
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-emerald-700">table_chart</span>
+<span>Google Sheet:</span>
+<span class="font-code-formula text-code-formula font-semibold text-on-surface">"Attendance &amp; Sessions" (ID: 1h9k...fxQ)</span>
+</div>
+<div class="h-4 w-[1px] bg-outline-variant hidden sm:block"></div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">api</span>
+<span class="font-code-formula text-code-formula">getAttendance | recordAttendance | updateAttendance | exportAttendanceToSheets</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm bg-surface-container-low px-3 py-1.5 rounded-lg self-start xl:self-auto">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">schedule</span>
+<span id="syncTimestamp">Sinkronisasi Terakhir: Hari ini, 10:45 WIB</span>
+<button class="text-secondary hover:text-primary transition-colors ml-1" onclick="triggerGASync()" title="Segarkan Data">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+</button>
+</div>
+</div>
+<!-- KPI ANALYTICS METRIC CARDS -->
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md mb-space-lg">
+<!-- Card 1: Rata-Rata Kehadiran -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase font-semibold tracking-wider text-on-surface-variant">Rata-Rata Kehadiran Kelas</span>
+<span class="font-display text-display text-primary font-bold mt-1 tracking-tight">94.6%</span>
+</div>
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">show_chart</span>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs">
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-700" style="width: 94.6%"></div>
+</div>
+<div class="flex justify-between items-center mt-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center text-emerald-700 font-semibold gap-0.5">
+<span class="material-symbols-outlined text-[16px]">trending_up</span> +1.4%
+          </span>
+<span class="font-code-formula text-code-formula">vs Semester Lalu</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Status Ambang Batas UAS -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase font-semibold tracking-wider text-on-surface-variant">Ambang Batas UAS (≥75%)</span>
+<div class="flex items-baseline gap-1.5 mt-1">
+<span class="font-display text-display text-on-surface font-bold tracking-tight">108</span>
+<span class="font-title-sm text-title-sm text-on-surface-variant font-medium">/ 112 Mahasiswa Aman</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">verified_user</span>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs">
+<div class="flex items-center justify-between bg-error-container/40 p-2 rounded-lg">
+<span class="flex items-center gap-1 font-label-md text-label-md font-semibold text-error">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+            4 Mahasiswa Cekal (&lt;75%)
+          </span>
+<button class="text-error font-label-sm text-label-sm underline font-semibold hover:opacity-80" onclick="filterTable('critical')">
+            Periksa
+          </button>
+</div>
+</div>
+</div>
+<!-- Card 3: Rekap Sesi Berjalan -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase font-semibold tracking-wider text-on-surface-variant">Kemajuan Sesi Perkuliahan</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-display text-display text-on-surface font-bold tracking-tight">8</span>
+<span class="font-title-sm text-title-sm text-on-surface-variant font-medium">/ 16 Pertemuan</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">event_repeat</span>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs">
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mb-1">
+<span>50.0% Semester Selesai</span>
+<span class="font-code-formula text-code-formula">Minggu ke-8</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden flex">
+<div class="bg-secondary h-full" style="width: 50%"></div>
+<div class="bg-outline-variant/30 h-full" style="width: 50%"></div>
+</div>
+</div>
+</div>
+<!-- Card 4: Distribusi Status Sesi Hari Ini -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-start justify-between mb-2">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase font-semibold tracking-wider text-on-surface-variant">Distribusi Hari Ini (Sesi 8)</span>
+<span class="font-title-md text-title-md font-bold text-on-surface">31 Mar 2025</span>
+</div>
+<span class="font-code-formula text-code-formula font-semibold text-primary bg-primary-fixed px-2 py-0.5 rounded">
+          N = 112
+        </span>
+</div>
+<div class="grid grid-cols-4 gap-1.5 text-center mt-1">
+<div class="bg-emerald-50 rounded-lg p-1.5 flex flex-col">
+<span class="font-title-md text-title-md font-bold text-emerald-800">104</span>
+<span class="font-label-sm text-label-sm text-emerald-700 font-semibold">HADIR</span>
+</div>
+<div class="bg-blue-50 rounded-lg p-1.5 flex flex-col">
+<span class="font-title-md text-title-md font-bold text-blue-800">4</span>
+<span class="font-label-sm text-label-sm text-blue-700 font-semibold">IZIN</span>
+</div>
+<div class="bg-amber-50 rounded-lg p-1.5 flex flex-col">
+<span class="font-title-md text-title-md font-bold text-amber-800">2</span>
+<span class="font-label-sm text-label-sm text-amber-700 font-semibold">SAKIT</span>
+</div>
+<div class="bg-rose-50 rounded-lg p-1.5 flex flex-col">
+<span class="font-title-md text-title-md font-bold text-rose-800">2</span>
+<span class="font-label-sm text-label-sm text-rose-700 font-semibold">ALPA</span>
+</div>
+</div>
+</div>
+</div>
+<!-- LECTURER MANAGEMENT VIEW (Toggled via Mode Dosen) -->
+<div class="flex flex-col w-full" id="lecturerViewSection">
+<!-- MEETING SESI & DATE CONTROL BAR -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm mb-space-md flex flex-col gap-space-md">
+<!-- Selector Row -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md items-center">
+<!-- Course Selector -->
+<div class="lg:col-span-4 flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface-variant">Mata Kuliah &amp; Kelas</label>
+<div class="relative">
+<select class="w-full h-10 pl-3 pr-8 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container font-semibold transition-colors appearance-none cursor-pointer">
+<option selected="">MAT201 - Kalkulus Multivariabel (Kelas A &amp; C)</option>
+<option>MAT301 - Analisis Riil I (Kelas B)</option>
+<option>MAT403 - Geometri Diferensial (Kelas Reguler)</option>
+<option>MAT102 - Aljabar Linear Elementer (Kelas Gabungan)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-2.5 text-on-surface-variant pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Meeting Session Selector -->
+<div class="lg:col-span-8 flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface-variant">Pilih Sesi &amp; Topik Materi Tatap Muka</label>
+<div class="flex items-center gap-space-sm flex-wrap sm:flex-nowrap">
+<div class="relative flex-1 min-w-[260px]">
+<select class="w-full h-10 pl-3 pr-8 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container font-semibold transition-colors appearance-none cursor-pointer" id="sessionPicker" onchange="changeSession(this.value)">
+<option selected="" value="8">Pertemuan 08: 31 Maret 2025 (Senin, 08:00 - 10:30 WIB) - Teorema Divergensi Gauss &amp; Fluks Medan</option>
+<option value="7">Pertemuan 07: 24 Maret 2025 (Senin, 08:00 - 10:30 WIB) - Teorema Green pada Bidang</option>
+<option value="6">Pertemuan 06: 17 Maret 2025 (Senin, 08:00 - 10:30 WIB) - Integral Garis &amp; Medan Vektor Konservatif</option>
+<option value="5">Pertemuan 05: 10 Maret 2025 (Senin, 08:00 - 10:30 WIB) - Integral Lipat Tiga Koordinat Tabung &amp; Bola</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-2.5 text-on-surface-variant pointer-events-none text-[20px]">expand_more</span>
+</div>
+<!-- QR code button -->
+<button class="h-10 px-3.5 bg-secondary text-on-secondary rounded-lg font-body-sm text-body-sm font-semibold flex items-center gap-1.5 shadow-sm hover:opacity-95 transition-opacity whitespace-nowrap" onclick="toggleQRCodeModal()">
+<span class="material-symbols-outlined text-[18px]">qr_code_scanner</span>
+<span>Presensi Mandiri QR (15m)</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Batch Actions & Filter Tabs -->
+<div class="pt-space-sm flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<!-- Filter Pills -->
+<div class="flex items-center gap-1 overflow-x-auto pb-1 sm:pb-0" id="filterPillsContainer">
+<button class="filter-pill active px-3 py-1 rounded-full font-label-md text-label-md font-semibold bg-primary text-on-primary shadow-sm transition-all whitespace-nowrap" onclick="applyFilter('all', this)">
+            Semua (112)
+          </button>
+<button class="filter-pill px-3 py-1 rounded-full font-label-md text-label-md font-semibold bg-surface-container-high text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" onclick="applyFilter('HADIR', this)">
+            HADIR (104)
+          </button>
+<button class="filter-pill px-3 py-1 rounded-full font-label-md text-label-md font-semibold bg-surface-container-high text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" onclick="applyFilter('IZIN', this)">
+            IZIN (4)
+          </button>
+<button class="filter-pill px-3 py-1 rounded-full font-label-md text-label-md font-semibold bg-surface-container-high text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" onclick="applyFilter('SAKIT', this)">
+            SAKIT (2)
+          </button>
+<button class="filter-pill px-3 py-1 rounded-full font-label-md text-label-md font-semibold bg-surface-container-high text-on-surface hover:bg-surface-container transition-all whitespace-nowrap" onclick="applyFilter('ALPA', this)">
+            ALPA (2)
+          </button>
+<button class="filter-pill px-3 py-1 rounded-full font-label-md text-label-md font-semibold bg-error-container text-on-error-container hover:bg-error-container/80 transition-all whitespace-nowrap" onclick="applyFilter('critical', this)">
+            Ambang Kritis &lt;75% (4)
+          </button>
+</div>
+<!-- Search and Action utilities -->
+<div class="flex items-center gap-2 flex-wrap">
+<div class="relative w-full sm:w-64">
+<span class="material-symbols-outlined absolute left-2.5 top-2.5 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full h-9 pl-9 pr-3 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container transition-colors" id="searchInput" onkeyup="handleSearch()" placeholder="Cari nama atau NIM..." type="text"/>
+</div>
+<button class="h-9 px-3 bg-emerald-700 text-on-primary hover:bg-emerald-800 rounded-lg font-body-sm text-body-sm font-semibold flex items-center gap-1 shadow-sm transition-colors whitespace-nowrap" onclick="markAllPresent()" title="Ubah semua status mahasiswa menjadi Hadir">
+<span class="material-symbols-outlined text-[16px]">done_all</span>
+<span>Tandai Semua HADIR</span>
+</button>
+<button class="h-9 px-3 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-lg font-body-sm text-body-sm font-semibold flex items-center gap-1 shadow-sm transition-colors whitespace-nowrap" onclick="exportToSheets()">
+<span class="material-symbols-outlined text-[16px] text-emerald-700">file_download</span>
+<span>Ekspor Rekap</span>
+</button>
+</div>
+</div>
+</div>
+<!-- MAIN ATTENDANCE TABLE (High Visual Density) -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden mb-space-lg">
+<div class="p-space-md flex items-center justify-between bg-surface-container-low/50">
+<div class="flex items-center gap-space-sm">
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Daftar Kehadiran Mahasiswa</span>
+<span class="bg-surface-container text-on-surface-variant font-code-formula text-code-formula px-2 py-0.5 rounded font-semibold">
+            Showing <span id="visibleCount">8</span> of 112 Entries
+          </span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ruang: FMIPA-304 • Jam Selesai: 10:30 WIB</span>
+</div>
+</div>
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm tracking-wider uppercase font-semibold">
+<th class="py-3 px-3 w-10 text-center">
+<input class="rounded text-primary cursor-pointer" id="selectAllCheckbox" onchange="toggleSelectAll(this)" type="checkbox"/>
+</th>
+<th class="py-3 px-2 w-12 text-center">#</th>
+<th class="py-3 px-4 min-w-[220px]">Mahasiswa</th>
+<th class="py-3 px-3 min-w-[130px]">Attendance ID</th>
+<th class="py-3 px-3 min-w-[130px]">Waktu Presensi</th>
+<th class="py-3 px-3 min-w-[280px]">Status Kehadiran</th>
+<th class="py-3 px-3 text-right min-w-[140px]">Persentase Smt</th>
+<th class="py-3 px-4 min-w-[200px]">Catatan / Verifikasi</th>
+<th class="py-3 px-3 min-w-[160px]">Dicatat Oleh</th>
+<th class="py-3 px-3 text-center min-w-[80px]">Aksi</th>
+</tr>
+</thead>
+<tbody class="text-on-surface" id="attendanceTableBody">
+<!-- Row 1: Ahmad Fauzi (HADIR) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors" data-critical="false" data-name="Ahmad Fauzi" data-nim="2106734120" data-status="HADIR">
+<td class="py-2.5 px-3 text-center">
+<input class="row-checkbox rounded text-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-2.5 px-2 text-center font-code-formula text-code-formula text-on-surface-variant">01</td>
+<td class="py-2.5 px-4">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed font-bold font-label-md flex items-center justify-center shrink-0">
+                    AF
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm font-semibold truncate text-on-surface">Ahmad Fauzi</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant">NIM 2106734120 • S1 Mat</span>
+</div>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<span class="font-code-formula text-code-formula bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">
+                  ATT-2025-08-001
+                </span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">07:58 WIB</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Scan QR Presensi</span>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<div class="inline-flex p-0.5 bg-surface-container rounded-lg gap-0.5">
+<button class="px-2 py-1 rounded text-label-sm font-bold bg-emerald-700 text-on-primary shadow-xs" onclick="setStudentStatus(this, 'HADIR')">H</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'IZIN')">I</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'SAKIT')">S</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'ALPA')">A</button>
+<span class="ml-1 px-2 py-1 font-label-sm text-label-sm text-emerald-800 font-bold self-center">HADIR</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-code-formula text-code-formula font-bold text-emerald-800">100.0%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">8 dari 8 sesi</span>
+</div>
+</td>
+<td class="py-2.5 px-4">
+<span class="text-on-surface-variant text-body-sm italic">Tepat Waktu</span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col text-on-surface-variant font-label-sm text-label-sm">
+<span class="font-semibold text-on-surface">Sistem Presensi QR</span>
+<span class="font-code-formula">31 Mar 2025, 07:58</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary rounded hover:bg-surface-container transition-colors" onclick="openEditRecord('Ahmad Fauzi', '2106734120', 'HADIR', 'Tepat Waktu', 'ATT-2025-08-001')" title="Ubah Data">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+<!-- Row 2: Siti Lathifah Zahra (IZIN - Dispensasi KN MIPA) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors" data-critical="false" data-name="Siti Lathifah Zahra" data-nim="2206891044" data-status="IZIN">
+<td class="py-2.5 px-3 text-center">
+<input class="row-checkbox rounded text-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-2.5 px-2 text-center font-code-formula text-code-formula text-on-surface-variant">02</td>
+<td class="py-2.5 px-4">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed text-primary font-bold font-label-md flex items-center justify-center shrink-0">
+                    SZ
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm font-semibold truncate text-on-surface">Siti Lathifah Zahra</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant">NIM 2206891044 • S1 Mat</span>
+</div>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<span class="font-code-formula text-code-formula bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">
+                  ATT-2025-08-002
+                </span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">08:02 WIB</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Diajukan Dosen</span>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<div class="inline-flex p-0.5 bg-surface-container rounded-lg gap-0.5">
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'HADIR')">H</button>
+<button class="px-2 py-1 rounded text-label-sm font-bold bg-secondary text-on-secondary shadow-xs" onclick="setStudentStatus(this, 'IZIN')">I</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'SAKIT')">S</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'ALPA')">A</button>
+<span class="ml-1 px-2 py-1 font-label-sm text-label-sm text-secondary font-bold self-center">IZIN</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-code-formula text-code-formula font-bold text-on-surface">87.5%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">7 dari 8 sesi</span>
+</div>
+</td>
+<td class="py-2.5 px-4">
+<div class="flex items-center gap-1.5 text-secondary font-semibold">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span class="truncate">Dispensasi Delegasi KN MIPA Matematika</span>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col text-on-surface-variant font-label-sm text-label-sm">
+<span class="font-semibold text-on-surface">Prof. Hendra Gunawan</span>
+<span class="font-code-formula">31 Mar 2025, 08:02</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary rounded hover:bg-surface-container transition-colors" onclick="openEditRecord('Siti Lathifah Zahra', '2206891044', 'IZIN', 'Dispensasi Delegasi KN MIPA Matematika', 'ATT-2025-08-002')" title="Ubah Data">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+<!-- Row 3: Fariz Wicaksono (SAKIT - Surat Klinik) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors" data-critical="false" data-name="Fariz Wicaksono" data-nim="10122045" data-status="SAKIT">
+<td class="py-2.5 px-3 text-center">
+<input class="row-checkbox rounded text-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-2.5 px-2 text-center font-code-formula text-code-formula text-on-surface-variant">03</td>
+<td class="py-2.5 px-4">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface font-bold font-label-md flex items-center justify-center shrink-0">
+                    FW
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm font-semibold truncate text-on-surface">Fariz Wicaksono</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant">NIM 10122045 • S1 Mat</span>
+</div>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<span class="font-code-formula text-code-formula bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">
+                  ATT-2025-08-003
+                </span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">08:10 WIB</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Surat Terverifikasi</span>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<div class="inline-flex p-0.5 bg-surface-container rounded-lg gap-0.5">
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'HADIR')">H</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'IZIN')">I</button>
+<button class="px-2 py-1 rounded text-label-sm font-bold bg-amber-600 text-on-primary shadow-xs" onclick="setStudentStatus(this, 'SAKIT')">S</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'ALPA')">A</button>
+<span class="ml-1 px-2 py-1 font-label-sm text-label-sm text-amber-800 font-bold self-center">SAKIT</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-code-formula text-code-formula font-bold text-on-surface">87.5%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">7 dari 8 sesi</span>
+</div>
+</td>
+<td class="py-2.5 px-4">
+<div class="flex items-center gap-1.5 text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-amber-600">attachment</span>
+<span class="truncate">Surat Klinik No. 412/SK/25</span>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col text-on-surface-variant font-label-sm text-label-sm">
+<span class="font-semibold text-on-surface">Farhan R. (Asisten)</span>
+<span class="font-code-formula">31 Mar 2025, 08:12</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary rounded hover:bg-surface-container transition-colors" onclick="openEditRecord('Fariz Wicaksono', '10122045', 'SAKIT', 'Surat Dokter Klinik Kampus No. 412/SK/25', 'ATT-2025-08-003')" title="Ubah Data">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+<!-- Row 4: Arif Rahman (ALPA - KRITIS 62.5%) -->
+<tr class="hover:bg-error-container/20 transition-colors bg-error-container/10" data-critical="true" data-name="Arif Rahman" data-nim="10122112" data-status="ALPA">
+<td class="py-2.5 px-3 text-center">
+<input class="row-checkbox rounded text-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-2.5 px-2 text-center font-code-formula text-code-formula text-on-surface-variant">04</td>
+<td class="py-2.5 px-4">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-error text-on-error font-bold font-label-md flex items-center justify-center shrink-0">
+                    AR
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm font-semibold truncate text-error">Arif Rahman</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant">NIM 10122112 • S1 Mat</span>
+</div>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<span class="font-code-formula text-code-formula bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">
+                  ATT-2025-08-004
+                </span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col">
+<span class="font-semibold text-error">--:--</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tidak Hadir</span>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<div class="inline-flex p-0.5 bg-surface-container rounded-lg gap-0.5">
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'HADIR')">H</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'IZIN')">I</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'SAKIT')">S</button>
+<button class="px-2 py-1 rounded text-label-sm font-bold bg-error text-on-error shadow-xs" onclick="setStudentStatus(this, 'ALPA')">A</button>
+<span class="ml-1 px-2 py-1 font-label-sm text-label-sm text-error font-bold self-center">ALPA</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-code-formula text-code-formula font-bold text-error">62.5%</span>
+<span class="font-label-sm text-label-sm text-error font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]">warning</span> Terancam Cekal
+                  </span>
+</div>
+</td>
+<td class="py-2.5 px-4">
+<span class="font-label-sm text-label-sm bg-error-container text-on-error-container px-2 py-0.5 rounded font-semibold">
+                  Tanpa Keterangan (3x Alpa)
+                </span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col text-on-surface-variant font-label-sm text-label-sm">
+<span class="font-semibold text-on-surface">Auto-System</span>
+<span class="font-code-formula">31 Mar 2025, 08:30</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary rounded hover:bg-surface-container transition-colors" onclick="openEditRecord('Arif Rahman', '10122112', 'ALPA', 'Tanpa Keterangan', 'ATT-2025-08-004')" title="Ubah Data">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+<!-- Row 5: Maya Safitri (HADIR - 100%) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors" data-critical="false" data-name="Maya Safitri" data-nim="2306912340" data-status="HADIR">
+<td class="py-2.5 px-3 text-center">
+<input class="row-checkbox rounded text-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-2.5 px-2 text-center font-code-formula text-code-formula text-on-surface-variant">05</td>
+<td class="py-2.5 px-4">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-tertiary text-on-tertiary font-bold font-label-md flex items-center justify-center shrink-0">
+                    MS
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm font-semibold truncate text-on-surface">Maya Safitri</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant">NIM 2306912340 • S1 Mat</span>
+</div>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<span class="font-code-formula text-code-formula bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">
+                  ATT-2025-08-005
+                </span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">07:51 WIB</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Scan QR Presensi</span>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<div class="inline-flex p-0.5 bg-surface-container rounded-lg gap-0.5">
+<button class="px-2 py-1 rounded text-label-sm font-bold bg-emerald-700 text-on-primary shadow-xs" onclick="setStudentStatus(this, 'HADIR')">H</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'IZIN')">I</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'SAKIT')">S</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'ALPA')">A</button>
+<span class="ml-1 px-2 py-1 font-label-sm text-label-sm text-emerald-800 font-bold self-center">HADIR</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-code-formula text-code-formula font-bold text-emerald-800">100.0%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">8 dari 8 sesi</span>
+</div>
+</td>
+<td class="py-2.5 px-4">
+<span class="text-on-surface-variant text-body-sm italic">Tepat Waktu</span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col text-on-surface-variant font-label-sm text-label-sm">
+<span class="font-semibold text-on-surface">Sistem Presensi QR</span>
+<span class="font-code-formula">31 Mar 2025, 07:51</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary rounded hover:bg-surface-container transition-colors" onclick="openEditRecord('Maya Safitri', '2306912340', 'HADIR', 'Tepat Waktu', 'ATT-2025-08-005')" title="Ubah Data">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+<!-- Row 6: Rian Pratama (HADIR - 75% AMBANG BATAS PAS) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors" data-critical="false" data-name="Rian Pratama" data-nim="2006543219" data-status="HADIR">
+<td class="py-2.5 px-3 text-center">
+<input class="row-checkbox rounded text-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-2.5 px-2 text-center font-code-formula text-code-formula text-on-surface-variant">06</td>
+<td class="py-2.5 px-4">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface font-bold font-label-md flex items-center justify-center shrink-0">
+                    RP
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm font-semibold truncate text-on-surface">Rian Pratama</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant">NIM 2006543219 • S1 Mat</span>
+</div>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<span class="font-code-formula text-code-formula bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">
+                  ATT-2025-08-006
+                </span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">08:04 WIB</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Manual Input</span>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<div class="inline-flex p-0.5 bg-surface-container rounded-lg gap-0.5">
+<button class="px-2 py-1 rounded text-label-sm font-bold bg-emerald-700 text-on-primary shadow-xs" onclick="setStudentStatus(this, 'HADIR')">H</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'IZIN')">I</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'SAKIT')">S</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'ALPA')">A</button>
+<span class="ml-1 px-2 py-1 font-label-sm text-label-sm text-emerald-800 font-bold self-center">HADIR</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-code-formula text-code-formula font-bold text-amber-700">75.0%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">6 dari 8 sesi</span>
+</div>
+</td>
+<td class="py-2.5 px-4">
+<span class="text-on-surface-variant text-body-sm italic">Hadir di kelas</span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col text-on-surface-variant font-label-sm text-label-sm">
+<span class="font-semibold text-on-surface">Prof. Hendra Gunawan</span>
+<span class="font-code-formula">31 Mar 2025, 08:04</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary rounded hover:bg-surface-container transition-colors" onclick="openEditRecord('Rian Pratama', '2006543219', 'HADIR', 'Hadir di kelas', 'ATT-2025-08-006')" title="Ubah Data">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+<!-- Row 7: Dewi Anggraini (HADIR) -->
+<tr class="hover:bg-surface-container-low/40 transition-colors" data-critical="false" data-name="Dewi Anggraini" data-nim="2206894411" data-status="HADIR">
+<td class="py-2.5 px-3 text-center">
+<input class="row-checkbox rounded text-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-2.5 px-2 text-center font-code-formula text-code-formula text-on-surface-variant">07</td>
+<td class="py-2.5 px-4">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary font-bold font-label-md flex items-center justify-center shrink-0">
+                    DA
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm font-semibold truncate text-on-surface">Dewi Anggraini</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant">NIM 2206894411 • S1 Mat</span>
+</div>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<span class="font-code-formula text-code-formula bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">
+                  ATT-2025-08-007
+                </span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">07:55 WIB</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Scan QR Presensi</span>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<div class="inline-flex p-0.5 bg-surface-container rounded-lg gap-0.5">
+<button class="px-2 py-1 rounded text-label-sm font-bold bg-emerald-700 text-on-primary shadow-xs" onclick="setStudentStatus(this, 'HADIR')">H</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'IZIN')">I</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'SAKIT')">S</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'ALPA')">A</button>
+<span class="ml-1 px-2 py-1 font-label-sm text-label-sm text-emerald-800 font-bold self-center">HADIR</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-code-formula text-code-formula font-bold text-emerald-800">100.0%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">8 dari 8 sesi</span>
+</div>
+</td>
+<td class="py-2.5 px-4">
+<span class="text-on-surface-variant text-body-sm italic">Tepat Waktu</span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col text-on-surface-variant font-label-sm text-label-sm">
+<span class="font-semibold text-on-surface">Sistem Presensi QR</span>
+<span class="font-code-formula">31 Mar 2025, 07:55</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary rounded hover:bg-surface-container transition-colors" onclick="openEditRecord('Dewi Anggraini', '2206894411', 'HADIR', 'Tepat Waktu', 'ATT-2025-08-007')" title="Ubah Data">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+<!-- Row 8: Dimas Wahyudi (ALPA - Cekal 50.0%) -->
+<tr class="hover:bg-error-container/20 transition-colors bg-error-container/10" data-critical="true" data-name="Dimas Wahyudi" data-nim="2106739981" data-status="ALPA">
+<td class="py-2.5 px-3 text-center">
+<input class="row-checkbox rounded text-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-2.5 px-2 text-center font-code-formula text-code-formula text-on-surface-variant">08</td>
+<td class="py-2.5 px-4">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-error text-on-error font-bold font-label-md flex items-center justify-center shrink-0">
+                    DW
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm font-semibold truncate text-error">Dimas Wahyudi</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant">NIM 2106739981 • S1 Mat</span>
+</div>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<span class="font-code-formula text-code-formula bg-surface-container px-2 py-0.5 rounded text-on-surface-variant">
+                  ATT-2025-08-008
+                </span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col">
+<span class="font-semibold text-error">--:--</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tidak Hadir</span>
+</div>
+</td>
+<td class="py-2.5 px-3">
+<div class="inline-flex p-0.5 bg-surface-container rounded-lg gap-0.5">
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'HADIR')">H</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'IZIN')">I</button>
+<button class="px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high" onclick="setStudentStatus(this, 'SAKIT')">S</button>
+<button class="px-2 py-1 rounded text-label-sm font-bold bg-error text-on-error shadow-xs" onclick="setStudentStatus(this, 'ALPA')">A</button>
+<span class="ml-1 px-2 py-1 font-label-sm text-label-sm text-error font-bold self-center">ALPA</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-code-formula text-code-formula font-bold text-error">50.0%</span>
+<span class="font-label-sm text-label-sm text-error font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]">block</span> Cekal UAS
+                  </span>
+</div>
+</td>
+<td class="py-2.5 px-4">
+<span class="font-label-sm text-label-sm bg-error-container text-on-error-container px-2 py-0.5 rounded font-semibold">
+                  Surat Peringatan 1 Dikirim
+                </span>
+</td>
+<td class="py-2.5 px-3">
+<div class="flex flex-col text-on-surface-variant font-label-sm text-label-sm">
+<span class="font-semibold text-on-surface">Auto-System</span>
+<span class="font-code-formula">31 Mar 2025, 08:30</span>
+</div>
+</td>
+<td class="py-2.5 px-3 text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary rounded hover:bg-surface-container transition-colors" onclick="openEditRecord('Dimas Wahyudi', '2106739981', 'ALPA', 'Surat Peringatan 1 Dikirim', 'ATT-2025-08-008')" title="Ubah Data">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination / Batch Bar -->
+<div class="p-space-md bg-surface-container-low/60 flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span>Tindakan Terpilih:</span>
+<button class="px-2.5 py-1 bg-surface-container-lowest text-on-surface rounded font-label-sm font-semibold hover:bg-surface-container shadow-xs" onclick="alert('Status terpilih diperbarui ke HADIR')">Set HADIR</button>
+<button class="px-2.5 py-1 bg-surface-container-lowest text-on-surface rounded font-label-sm font-semibold hover:bg-surface-container shadow-xs" onclick="alert('Status terpilih diperbarui ke IZIN')">Set IZIN</button>
+<button class="px-2.5 py-1 bg-surface-container-lowest text-error rounded font-label-sm font-semibold hover:bg-surface-container shadow-xs" onclick="alert('Kirim notifikasi peringatan ambang batas')">Peringatkan Mahasiswa</button>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded bg-surface-container-lowest flex items-center justify-center text-on-surface hover:bg-surface-container shadow-xs">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<span class="px-3 font-code-formula text-code-formula font-semibold text-on-surface">Hal 1 dari 14</span>
+<button class="w-8 h-8 rounded bg-surface-container-lowest flex items-center justify-center text-on-surface hover:bg-surface-container shadow-xs">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- STUDENT VIEW (Riwayat Kehadiran Mahasiswa) -->
+<div class="hidden flex-col w-full mb-space-lg" id="studentViewSection">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-lg">
+<!-- Student Card Header -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md p-space-md bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-space-md">
+<div class="w-14 h-14 rounded-full bg-primary text-on-primary font-bold text-title-md flex items-center justify-center shadow-sm">
+            MS
+          </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Maya Safitri</span>
+<span class="bg-primary-fixed text-on-primary-fixed font-code-formula text-code-formula px-2 py-0.5 rounded font-semibold">
+                NIM 2306912340
+              </span>
+<span class="bg-emerald-50 text-emerald-800 font-label-sm text-label-sm px-2.5 py-0.5 rounded-full font-bold">
+                Mahasiswa Aktif Reguler
+              </span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+              Program Studi Sarjana Matematika • Pembimbing Akademik: Prof. Dr. Hendra Gunawan
+            </span>
+</div>
+</div>
+<div class="flex items-center gap-space-lg bg-surface-container-lowest px- space-md py-3 rounded-xl shadow-xs">
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm font-semibold uppercase text-on-surface-variant">Akumulasi Kehadiran</span>
+<span class="font-headline-md text-headline-md font-bold text-emerald-700">100.0%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">8 dari 8 Sesi Terlaksana</span>
+</div>
+<div class="w-12 h-12 rounded-full bg-emerald-50 text-emerald-700 flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">verified</span>
+</div>
+</div>
+</div>
+<!-- Eligibility Notice -->
+<div class="flex items-center gap-space-sm p-space-sm bg-emerald-50 text-emerald-900 rounded-lg">
+<span class="material-symbols-outlined text-[22px] text-emerald-700">check_circle</span>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between w-full">
+<span class="font-title-sm text-title-sm font-semibold">Memenuhi Syarat Mengikuti Ujian Akhir Semester (UAS)</span>
+<span class="font-label-sm text-label-sm text-emerald-800">Batas Minimum Departemen: 75%</span>
+</div>
+</div>
+<!-- Sesi Timeline Breakdown for Student -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md font-bold text-on-surface">Rincian Kehadiran Setiap Pertemuan</h3>
+<span class="font-code-formula text-code-formula text-on-surface-variant">MAT201 • Semester Genap 2024/2025</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm">
+<!-- Sesi 8 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded bg-primary-fixed text-primary font-code-formula text-code-formula font-bold flex items-center justify-center">08</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Teorema Divergensi Gauss &amp; Fluks Medan</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">31 Mar 2025 • 08:00 - 10:30 WIB</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-bold">HADIR</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant text-[11px] mt-0.5">07:51 WIB (QR)</span>
+</div>
+</div>
+<!-- Sesi 7 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded bg-primary-fixed text-primary font-code-formula text-code-formula font-bold flex items-center justify-center">07</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Teorema Green pada Bidang &amp; Aplikasi Sirkulasi</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">24 Mar 2025 • 08:00 - 10:30 WIB</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-bold">HADIR</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant text-[11px] mt-0.5">07:55 WIB (QR)</span>
+</div>
+</div>
+<!-- Sesi 6 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded bg-primary-fixed text-primary font-code-formula text-code-formula font-bold flex items-center justify-center">06</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Integral Garis &amp; Medan Vektor Konservatif</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">17 Mar 2025 • 08:00 - 10:30 WIB</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-bold">HADIR</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant text-[11px] mt-0.5">07:58 WIB (QR)</span>
+</div>
+</div>
+<!-- Sesi 5 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded bg-primary-fixed text-primary font-code-formula text-code-formula font-bold flex items-center justify-center">05</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Integral Lipat Tiga Tabung &amp; Bola</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">10 Mar 2025 • 08:00 - 10:30 WIB</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-bold">HADIR</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant text-[11px] mt-0.5">08:00 WIB (QR)</span>
+</div>
+</div>
+<!-- Sesi 4 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded bg-primary-fixed text-primary font-code-formula text-code-formula font-bold flex items-center justify-center">04</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Integral Lipat Dua &amp; Teorema Fubini</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">03 Mar 2025 • 08:00 - 10:30 WIB</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-bold">HADIR</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant text-[11px] mt-0.5">07:50 WIB (QR)</span>
+</div>
+</div>
+<!-- Sesi 3 -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded bg-primary-fixed text-primary font-code-formula text-code-formula font-bold flex items-center justify-center">03</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Pengali Lagrange &amp; Optimisasi Berkendala</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">24 Feb 2025 • 08:00 - 10:30 WIB</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-bold">HADIR</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant text-[11px] mt-0.5">07:54 WIB (QR)</span>
+</div>
+</div>
+</div>
+<div class="p-space-sm bg-surface-container-high/40 rounded-lg flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-2">
+<span>Menampilkan 6 dari 8 sesi riwayat terkini</span>
+<button class="text-primary font-semibold hover:underline">Lihat Seluruh 8 Sesi Lengkap</button>
+</div>
+</div>
+</div>
+</div>
+<!-- ACADEMIC REGULATIONS & FOOTER NOTE -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm mb-space-md flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-sm max-w-4xl">
+<span class="material-symbols-outlined text-[24px] text-primary shrink-0 mt-0.5">policy</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-bold text-on-surface">Peraturan Akademik FMIPA No. 12/SK/2024</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+          Mahasiswa dengan persentase kehadiran kumulatif di bawah <strong>75%</strong> tanpa dispensasi resmi (surat tugas dekanat / surat sakit resmi dokter) tidak diperkenankan mengikuti <strong>Ujian Akhir Semester (UAS)</strong>. Verifikasi status dispensasi diproses paling lambat 7 hari kerja pasca sesi kuliah.
+        </p>
+</div>
+</div>
+<div class="flex flex-col text-right font-code-formula text-code-formula text-on-surface-variant shrink-0">
+<span class="font-semibold text-primary">Sistem Presensi GAS v3.4.2</span>
+<span>Automated Sync Pipeline</span>
+</div>
+</div>
+<!-- MODAL 1: EDIT ATTENDANCE RECORD (GAS updateAttendance()) -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-xs z-50 hidden items-center justify-center p-4" id="editRecordModal">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl w-full max-w-lg overflow-hidden flex flex-col">
+<div class="p-space-md bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">edit_calendar</span>
+<h3 class="font-title-md text-title-md font-bold text-on-surface">Ubah Catatan Presensi Mahasiswa</h3>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="closeModal('editRecordModal')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<form class="p-space-md flex flex-col gap-space-md" onsubmit="saveAttendanceRecord(event)">
+<div class="flex items-center justify-between p-3 bg-surface-container-low rounded-lg">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-bold text-on-surface" id="modalStudentName">Ahmad Fauzi</span>
+<span class="font-code-formula text-code-formula text-on-surface-variant" id="modalStudentNIM">NIM 2106734120</span>
+</div>
+<span class="font-code-formula text-code-formula bg-surface-container px-2 py-1 rounded text-primary font-semibold" id="modalAttendanceId">ATT-2025-08-001</span>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface-variant">Status Kehadiran</label>
+<div class="grid grid-cols-4 gap-2">
+<label class="flex flex-col items-center justify-center p-2 rounded-lg bg-surface-container-low border border-transparent has-checked:border-emerald-600 has-checked:bg-emerald-50 cursor-pointer">
+<input class="sr-only" name="modalStatus" type="radio" value="HADIR"/>
+<span class="font-bold text-emerald-800 text-body-sm">HADIR</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tatap Muka</span>
+</label>
+<label class="flex flex-col items-center justify-center p-2 rounded-lg bg-surface-container-low border border-transparent has-checked:border-blue-600 has-checked:bg-blue-50 cursor-pointer">
+<input class="sr-only" name="modalStatus" type="radio" value="IZIN"/>
+<span class="font-bold text-blue-800 text-body-sm">IZIN</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Dispensasi</span>
+</label>
+<label class="flex flex-col items-center justify-center p-2 rounded-lg bg-surface-container-low border border-transparent has-checked:border-amber-600 has-checked:bg-amber-50 cursor-pointer">
+<input class="sr-only" name="modalStatus" type="radio" value="SAKIT"/>
+<span class="font-bold text-amber-800 text-body-sm">SAKIT</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Surat Dokter</span>
+</label>
+<label class="flex flex-col items-center justify-center p-2 rounded-lg bg-surface-container-low border border-transparent has-checked:border-error has-checked:bg-error-container cursor-pointer">
+<input class="sr-only" name="modalStatus" type="radio" value="ALPA"/>
+<span class="font-bold text-error text-body-sm">ALPA</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tanpa Berita</span>
+</label>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface-variant">Tautan Dokumen Dispensasi / Surat Sakit (Google Drive / Sheets)</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-2.5 top-2.5 text-on-surface-variant text-[18px]">link</span>
+<input class="w-full h-10 pl-9 pr-3 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none focus:bg-surface-container transition-colors" placeholder="https://drive.google.com/file/d/..." type="url"/>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface-variant">Catatan Akademik / Keterangan</label>
+<textarea class="w-full p-2.5 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none focus:bg-surface-container transition-colors" id="modalNotes" placeholder="Catatan verifikasi dosen atau asisten..." rows="2"></textarea>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-xs">
+<button class="px-4 py-2 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-lg font-body-sm text-body-sm font-semibold transition-colors" onclick="closeModal('editRecordModal')" type="button">
+            Batal
+          </button>
+<button class="px-4 py-2 bg-primary text-on-primary hover:bg-primary-container rounded-lg font-body-sm text-body-sm font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="submit">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Simpan ke Sheets (GAS)</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+<!-- MODAL 2: BUKA SESI PRESENSI BARU -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-xs z-50 hidden items-center justify-center p-4" id="newSessionModal">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl w-full max-w-lg overflow-hidden flex flex-col">
+<div class="p-space-md bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">add_box</span>
+<h3 class="font-title-md text-title-md font-bold text-on-surface">Buka Sesi Presensi Baru</h3>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="closeModal('newSessionModal')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<form class="p-space-md flex flex-col gap-space-md" onsubmit="createNewSession(event)">
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface-variant">Nomor Pertemuan</label>
+<select class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface font-semibold focus:outline-none focus:bg-surface-container">
+<option>Pertemuan 09 (07 April 2025)</option>
+<option>Pertemuan 10 (14 April 2025)</option>
+<option>Pertemuan 11 (21 April 2025)</option>
+</select>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface-variant">Ruang Kelas</label>
+<input class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none focus:bg-surface-container font-semibold" type="text" value="FMIPA-304 (Lantai 3)"/>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface-variant">Topik Pembahasan / Silabus</label>
+<input class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none focus:bg-surface-container" placeholder="Contoh: Teorema Stokes &amp; Vektor Lapangan Rotasi" required="" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface-variant">Waktu Mulai Presensi</label>
+<input class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none focus:bg-surface-container" type="time" value="08:00"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface-variant">Toleransi Batas Masuk</label>
+<select class="w-full h-10 px-3 bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none focus:bg-surface-container">
+<option>15 Menit (Sesuai SOP FMIPA)</option>
+<option>30 Menit</option>
+<option>Sepanjang Jam Perkuliahan</option>
+</select>
+</div>
+</div>
+<div class="p-3 bg-surface-container-low rounded-lg flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-semibold text-on-surface">Generate QR Mandiri Dinamis</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Mahasiswa scan via LMS Matematika Mobile</span>
+</div>
+<input checked="" class="w-4 h-4 text-primary rounded cursor-pointer" type="checkbox"/>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-xs">
+<button class="px-4 py-2 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-lg font-body-sm text-body-sm font-semibold transition-colors" onclick="closeModal('newSessionModal')" type="button">
+            Batal
+          </button>
+<button class="px-4 py-2 bg-primary text-on-primary hover:bg-primary-container rounded-lg font-body-sm text-body-sm font-semibold transition-colors flex items-center gap-1.5 shadow-sm" type="submit">
+<span class="material-symbols-outlined text-[18px]">publish</span>
+<span>Buka Sesi di Spreadsheet</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+<!-- MODAL 3: QR CODE DISPLAY MODAL -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-xs z-50 hidden items-center justify-center p-4" id="qrCodeModal">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl w-full max-w-sm overflow-hidden flex flex-col items-center p-space-lg text-center">
+<div class="w-full flex justify-between items-center mb-space-sm">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded">QR SESI AKTIF (15:00)</span>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="toggleQRCodeModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<h3 class="font-title-md text-title-md font-bold text-on-surface">MAT201 • Sesi 08</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Scan QR melalui aplikasi mahasiswa LMS Matematika</p>
+<!-- SVG QR Code Generator Art -->
+<div class="p-4 bg-surface-container-lowest rounded-xl shadow-md border-2 border-primary/20 mb-space-md flex flex-col items-center justify-center">
+<svg class="w-48 h-48 text-on-surface" fill="currentColor" viewbox="0 0 100 100">
+<!-- Corners -->
+<rect fill="none" height="26" rx="2" stroke="currentColor" stroke-width="4" width="26" x="5" y="5"></rect>
+<rect fill="currentColor" height="14" width="14" x="11" y="11"></rect>
+<rect fill="none" height="26" rx="2" stroke="currentColor" stroke-width="4" width="26" x="69" y="5"></rect>
+<rect fill="currentColor" height="14" width="14" x="75" y="11"></rect>
+<rect fill="none" height="26" rx="2" stroke="currentColor" stroke-width="4" width="26" x="5" y="69"></rect>
+<rect fill="currentColor" height="14" width="14" x="11" y="75"></rect>
+<!-- Data blocks mock -->
+<rect height="6" width="6" x="36" y="8"></rect>
+<rect height="6" width="10" x="46" y="8"></rect>
+<rect height="8" width="8" x="36" y="20"></rect>
+<rect height="6" width="14" x="48" y="20"></rect>
+<rect height="10" width="6" x="8" y="36"></rect>
+<rect height="6" width="12" x="20" y="36"></rect>
+<rect height="8" width="8" x="36" y="36"></rect>
+<rect height="8" width="8" x="48" y="36"></rect>
+<rect height="6" width="12" x="60" y="36"></rect>
+<rect height="6" width="16" x="76" y="36"></rect>
+<rect height="6" width="14" x="8" y="50"></rect>
+<rect height="12" width="6" x="26" y="48"></rect>
+<rect height="6" width="16" x="36" y="48"></rect>
+<rect height="16" width="8" x="56" y="48"></rect>
+<rect height="6" width="12" x="68" y="48"></rect>
+<rect height="16" width="8" x="84" y="48"></rect>
+<rect height="6" width="10" x="36" y="68"></rect>
+<rect height="14" width="14" x="50" y="68"></rect>
+<rect height="6" width="14" x="68" y="68"></rect>
+<rect height="12" width="10" x="36" y="80"></rect>
+<rect height="12" width="24" x="68" y="80"></rect>
+</svg>
+</div>
+<div class="flex items-center gap-1.5 font-code-formula text-code-formula bg-surface-container px-3 py-1 rounded text-on-surface font-semibold mb-space-sm">
+<span>KODE MANUAL:</span>
+<span class="tracking-widest text-primary font-bold">GAUSS-8821</span>
+</div>
+<div class="flex items-center justify-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-emerald-700 animate-spin">refresh</span>
+<span>Kode kadaluarsa otomatis dalam 11:42 menit</span>
+</div>
+</div>
+</div>
+</div>
+<!-- CLIENT JAVASCRIPT FOR MICRO-INTERACTIONS & GAS PROTOCOLS -->
+<script>
+  // Role Switcher: Lecturer vs Student Preview
+  function switchRole(role) {
+    const btnLecturer = document.getElementById('btnRoleLecturer');
+    const btnStudent = document.getElementById('btnRoleStudent');
+    const secLecturer = document.getElementById('lecturerViewSection');
+    const secStudent = document.getElementById('studentViewSection');
+
+    if (role === 'lecturer') {
+      btnLecturer.className = 'px-3 py-1.5 rounded-md font-label-md text-label-md font-semibold transition-all bg-surface-container-lowest text-primary shadow-sm';
+      btnStudent.className = 'px-3 py-1.5 rounded-md font-label-md text-label-md font-semibold transition-all text-on-surface-variant hover:text-on-surface';
+      secLecturer.classList.remove('hidden');
+      secStudent.classList.add('hidden');
+    } else {
+      btnStudent.className = 'px-3 py-1.5 rounded-md font-label-md text-label-md font-semibold transition-all bg-surface-container-lowest text-primary shadow-sm';
+      btnLecturer.className = 'px-3 py-1.5 rounded-md font-label-md text-label-md font-semibold transition-all text-on-surface-variant hover:text-on-surface';
+      secStudent.classList.remove('hidden');
+      secLecturer.classList.add('hidden');
+    }
+  }
+
+  // Google Sheets Sync simulation
+  function triggerGASync() {
+    const icon = document.getElementById('syncIcon');
+    const timestamp = document.getElementById('syncTimestamp');
+    if (icon) icon.classList.add('animate-spin');
+
+    setTimeout(() => {
+      if (icon) icon.classList.remove('animate-spin');
+      const now = new Date();
+      const timeStr = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0') + ' WIB';
+      if (timestamp) timestamp.innerText = 'Sinkronisasi Terakhir: Hari ini, ' + timeStr;
+      showToastNotification('GAS Sync Berhasil: 112 data presensi tersinkron ke Google Sheets.');
+    }, 900);
+  }
+
+  // Filter Table
+  function applyFilter(filterType, element) {
+    const pills = document.querySelectorAll('.filter-pill');
+    pills.forEach(p => {
+      p.className = 'filter-pill px-3 py-1 rounded-full font-label-md text-label-md font-semibold bg-surface-container-high text-on-surface hover:bg-surface-container transition-all whitespace-nowrap';
+    });
+    element.className = 'filter-pill active px-3 py-1 rounded-full font-label-md text-label-md font-semibold bg-primary text-on-primary shadow-sm transition-all whitespace-nowrap';
+
+    const rows = document.querySelectorAll('#attendanceTableBody tr');
+    let visible = 0;
+    rows.forEach(r => {
+      const status = r.getAttribute('data-status');
+      const isCritical = r.getAttribute('data-critical') === 'true';
+
+      if (filterType === 'all') {
+        r.classList.remove('hidden');
+        visible++;
+      } else if (filterType === 'critical') {
+        if (isCritical) {
+          r.classList.remove('hidden');
+          visible++;
+        } else {
+          r.classList.add('hidden');
+        }
+      } else {
+        if (status === filterType) {
+          r.classList.remove('hidden');
+          visible++;
+        } else {
+          r.classList.add('hidden');
+        }
+      }
+    });
+
+    const countElem = document.getElementById('visibleCount');
+    if (countElem) countElem.innerText = visible;
+  }
+
+  // Filter Table via Card link
+  function filterTable(filterType) {
+    const container = document.getElementById('filterPillsContainer');
+    if (!container) return;
+    const buttons = container.querySelectorAll('button');
+    if (filterType === 'critical' && buttons.length >= 6) {
+      applyFilter('critical', buttons[5]);
+    }
+  }
+
+  // Search input handler
+  function handleSearch() {
+    const q = document.getElementById('searchInput').value.toLowerCase().trim();
+    const rows = document.querySelectorAll('#attendanceTableBody tr');
+    let visible = 0;
+
+    rows.forEach(r => {
+      const name = (r.getAttribute('data-name') || '').toLowerCase();
+      const nim = (r.getAttribute('data-nim') || '').toLowerCase();
+      if (name.includes(q) || nim.includes(q)) {
+        r.classList.remove('hidden');
+        visible++;
+      } else {
+        r.classList.add('hidden');
+      }
+    });
+
+    const countElem = document.getElementById('visibleCount');
+    if (countElem) countElem.innerText = visible;
+  }
+
+  // Quick Inline Status Switcher
+  function setStudentStatus(btn, newStatus) {
+    const parent = btn.parentElement;
+    if (!parent) return;
+
+    // Reset button appearances inside this row pill
+    const buttons = parent.querySelectorAll('button');
+    buttons.forEach(b => {
+      b.className = 'px-2 py-1 rounded text-label-sm font-semibold text-on-surface-variant hover:bg-surface-container-high';
+    });
+
+    const labelSpan = parent.querySelector('span');
+
+    if (newStatus === 'HADIR') {
+      btn.className = 'px-2 py-1 rounded text-label-sm font-bold bg-emerald-700 text-on-primary shadow-xs';
+      if (labelSpan) {
+        labelSpan.className = 'ml-1 px-2 py-1 font-label-sm text-label-sm text-emerald-800 font-bold self-center';
+        labelSpan.innerText = 'HADIR';
+      }
+    } else if (newStatus === 'IZIN') {
+      btn.className = 'px-2 py-1 rounded text-label-sm font-bold bg-secondary text-on-secondary shadow-xs';
+      if (labelSpan) {
+        labelSpan.className = 'ml-1 px-2 py-1 font-label-sm text-label-sm text-secondary font-bold self-center';
+        labelSpan.innerText = 'IZIN';
+      }
+    } else if (newStatus === 'SAKIT') {
+      btn.className = 'px-2 py-1 rounded text-label-sm font-bold bg-amber-600 text-on-primary shadow-xs';
+      if (labelSpan) {
+        labelSpan.className = 'ml-1 px-2 py-1 font-label-sm text-label-sm text-amber-800 font-bold self-center';
+        labelSpan.innerText = 'SAKIT';
+      }
+    } else if (newStatus === 'ALPA') {
+      btn.className = 'px-2 py-1 rounded text-label-sm font-bold bg-error text-on-error shadow-xs';
+      if (labelSpan) {
+        labelSpan.className = 'ml-1 px-2 py-1 font-label-sm text-label-sm text-error font-bold self-center';
+        labelSpan.innerText = 'ALPA';
+      }
+    }
+
+    const row = parent.closest('tr');
+    if (row) {
+      row.setAttribute('data-status', newStatus);
+    }
+  }
+
+  // Mark all present quick action
+  function markAllPresent() {
+    const rows = document.querySelectorAll('#attendanceTableBody tr');
+    rows.forEach(r => {
+      const firstBtn = r.querySelector('td:nth-child(6) button:first-child');
+      if (firstBtn) {
+        setStudentStatus(firstBtn, 'HADIR');
+      }
+    });
+    showToastNotification('Berhasil menandai semua mahasiswa aktif sebagai HADIR.');
+  }
+
+  // Select All Checkbox
+  function toggleSelectAll(master) {
+    const boxes = document.querySelectorAll('.row-checkbox');
+    boxes.forEach(b => { b.checked = master.checked; });
+  }
+
+  // Modal handlers
+  function openModal(id) {
+    const modal = document.getElementById(id);
+    if (modal) {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+  }
+
+  function closeModal(id) {
+    const modal = document.getElementById(id);
+    if (modal) {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  }
+
+  function toggleQRCodeModal() {
+    const modal = document.getElementById('qrCodeModal');
+    if (modal.classList.contains('hidden')) {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    } else {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  }
+
+  // Edit Single Record
+  function openEditRecord(name, nim, status, notes, attId) {
+    document.getElementById('modalStudentName').innerText = name;
+    document.getElementById('modalStudentNIM').innerText = 'NIM ' + nim;
+    document.getElementById('modalAttendanceId').innerText = attId;
+    document.getElementById('modalNotes').value = notes;
+
+    const radios = document.getElementsByName('modalStatus');
+    radios.forEach(r => {
+      r.checked = (r.value === status);
+    });
+
+    openModal('editRecordModal');
+  }
+
+  function saveAttendanceRecord(e) {
+    e.preventDefault();
+    closeModal('editRecordModal');
+    showToastNotification('Perubahan presensi berhasil dikirim ke GAS backend.');
+  }
+
+  function createNewSession(e) {
+    e.preventDefault();
+    closeModal('newSessionModal');
+    showToastNotification('Sesi presensi baru berhasil dibuka dan QR kode diaktifkan.');
+  }
+
+  function exportToSheets() {
+    showToastNotification('Menyiapkan file ekspor presensi via Google Spreadsheet API...');
+  }
+
+  function changeSession(val) {
+    showToastNotification('Memuat data presensi untuk Sesi Pertemuan ' + val);
+  }
+
+  // Simple Notification Toast
+  function showToastNotification(msg) {
+    const toast = document.createElement('div');
+    toast.className = 'fixed bottom-6 right-6 bg-tertiary text-on-tertiary px-4 py-3 rounded-lg shadow-xl font-body-sm text-body-sm flex items-center gap-2 z-50 transition-all transform duration-300';
+    toast.innerHTML = `<span class="material-symbols-outlined text-[18px] text-emerald-400">check_circle</span><span>${msg}</span>`;
+    document.body.appendChild(toast);
+    setTimeout(() => {
+      toast.style.opacity = '0';
+      setTimeout(() => toast.remove(), 400);
+    }, 2800);
+  }
+</script></main><footer class="w-full bg-surface-container-low py-space-md px-space-lg border-t border-surface-container-high"><div class="w-full flex flex-col sm:flex-row items-center justify-between gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><div>© 2025 <span class="font-semibold text-on-surface">Departemen Matematika FMIPA</span>. Hak Cipta Dilindungi Undang-Undang.</div><div class="flex items-center gap-space-md font-code-formula text-code-formula"><span>Portal Akademik Dosen</span><span>Versi 3.4.2 (Build 2025.2-LMS)</span></div></div></footer></div></body></html>

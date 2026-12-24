@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline":"#757682","on-surface":"#191c1e","primary-fixed":"#dce1ff","tertiary":"#1d2b3d","surface-container-low":"#f2f4f6","on-secondary-fixed-variant":"#004395","error":"#ba1a1a","secondary-container":"#2170e4","error-container":"#ffdad6","surface-bright":"#f7f9fb","surface-tint":"#4059aa","inverse-primary":"#b6c4ff","on-tertiary-container":"#9eadc4","on-secondary":"#ffffff","surface-dim":"#d8dadc","surface-variant":"#e0e3e5","on-background":"#191c1e","inverse-on-surface":"#eff1f3","on-tertiary-fixed-variant":"#3a485b","secondary-fixed":"#d8e2ff","surface-container-highest":"#e0e3e5","on-primary-fixed":"#00164e","secondary-fixed-dim":"#adc6ff","on-error":"#ffffff","surface-container-lowest":"#ffffff","on-primary-fixed-variant":"#264191","outline-variant":"#c5c5d3","surface":"#f7f9fb","primary-container":"#1e3a8a","tertiary-fixed":"#d5e3fc","on-tertiary":"#ffffff","on-tertiary-fixed":"#0d1c2e","on-surface-variant":"#444651","on-primary-container":"#90a8ff","tertiary-fixed-dim":"#b9c7df","on-secondary-container":"#fefcff","on-secondary-fixed":"#001a42","on-primary":"#ffffff","primary":"#00236f","background":"#f7f9fb","tertiary-container":"#334154","secondary":"#0058be","surface-container-high":"#e6e8ea","primary-fixed-dim":"#b6c4ff","surface-container":"#eceef0","inverse-surface":"#2d3133","on-error-container":"#93000a"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"margin-mobile":"1rem","gutter-mobile":"1rem","margin":"2rem","space-sm":"0.5rem","space-lg":"1.5rem","space-xl":"2.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-md":"1rem"},"fontFamily":{"headline-sm":["Inter"],"body-lg":["Inter"],"body-sm":["Inter"],"display":["Inter"],"title-sm":["Inter"],"code-formula":["JetBrains Mono"],"title-md":["Inter"],"headline-lg-mobile":["Inter"],"label-md":["Inter"],"label-sm":["Inter"],"headline-md":["Inter"],"body-md":["Inter"],"headline-lg":["Inter"]},"fontSize":{"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"title-sm":["14px",{"lineHeight":"20px","fontWeight":"600"}],"code-formula":["13px",{"lineHeight":"20px","fontWeight":"400"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"headline-lg":["30px",{"lineHeight":"38px","letterSpacing":"-0.015em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest z-50 flex flex-col shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-md flex items-center gap-space-sm bg-surface-container-lowest border-b border-surface-container-high"><img alt="Brand logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WBeLIzanZiP_WPLsmKX3Jchz5p6doi6Gm0eWFLxF711ezb1GYQ4p5cTSrPnMhMpbIOmKUEBLXJxZP2Fho3OX7YQ3b4Vl1mWO4VbXMfCB91E7UbBi7aN6YEJYf_xmtMklGJV9hbhdyf-wD8RgrhXSHw2qG4W4RMdSCMYeUyexBpjma5p4KTRezAY5XT-UDvgTc6zLSjEjjLExUvvILF5lwPz86aEtzCoL0yeEI-MHcdH11-iggmU0eY-UuP"/><div class="flex flex-col"><span class="font-title-sm text-title-sm text-primary leading-tight font-bold tracking-tight">LMS Matematika</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">FMIPA • Portal Dosen</span></div></div><div class="px-space-md py-space-sm bg-surface-container-low"><div class="flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[16px] text-secondary">school</span><span class="font-label-md text-label-md font-semibold text-on-surface">Departemen Matematika</span></div><p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 truncate">KK Analisis &amp; Geometri</p></div><nav class="flex-1 px-space-sm py-space-md space-y-1 overflow-y-auto" data-active-classes="bg-primary-container text-on-primary font-semibold rounded-lg shadow-sm"><div class="px-space-sm pb-1 pt-0"><span class="font-label-sm text-label-sm font-semibold tracking-wider text-outline uppercase">Menu Utama</span></div><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="dashboard-dosen-lms-matematika" href="#">Dashboard</a><a aria-current="page" class="flex items-center px-space-sm py-2 transition-colors bg-primary-container text-on-primary font-semibold rounded-lg shadow-sm" data-path="lecturer-course-detail" href="#">Mata Kuliah Saya</a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="materi" href="#">Materi</a><div class="px-space-sm pt-space-sm pb-1"><span class="font-label-sm text-label-sm font-semibold tracking-wider text-outline uppercase">Akademik &amp; Evaluasi</span></div><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="tugas" href="#">Tugas</a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="pengumpulan" href="#">Pengumpulan</a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="penilaian" href="#">Penilaian</a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="presensi" href="#">Presensi</a><div class="px-space-sm pt-space-sm pb-1"><span class="font-label-sm text-label-sm font-semibold tracking-wider text-outline uppercase">Komunikasi &amp; Akun</span></div><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="pengumuman" href="#">Pengumuman</a><a class="flex items-center px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="profil" href="#">Profil</a></nav><div class="p-space-sm bg-surface-container-low border-t border-surface-container-high"><div class="flex items-center gap-space-xs"><span class="inline-block w-2 h-2 rounded-full bg-emerald-600"></span><span class="font-label-sm text-label-sm font-semibold text-on-surface">Google Sheets Sync Ready</span></div><div class="font-code-formula text-code-formula text-on-surface-variant mt-0.5">Spreadsheet Terhubung • v3.4.2</div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded-lg"><span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span><span class="font-label-md text-label-md font-semibold text-on-surface">T.A. 2024/2025 • Semester Genap</span></div><div class="hidden xl:flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-lg border border-surface-container-high"><span class="material-symbols-outlined text-[16px] text-emerald-700">sync</span><span class="font-label-sm text-label-sm text-on-surface font-semibold">Google Sheets Sync Ready</span></div></div><div class="flex items-center gap-space-md"><button aria-label="Notifikasi" class="relative p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span></button><div class="h-7 w-[1px] bg-outline-variant"></div><div class="flex items-center gap-space-sm pl-1"><div class="flex flex-col text-right hidden sm:flex"><span class="font-title-sm text-title-sm text-on-surface leading-tight font-semibold">Prof. Dr. Hendra Gunawan, M.Sc.</span><span class="font-label-sm text-label-sm text-on-surface-variant">NIP. 197804122003121002 • Dosen Tetap</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-on-surface-variant text-[18px] cursor-pointer">arrow_drop_down</span></div></div></header><main class="relative pt-16 bg-surface min-h-[calc(100vh-64px)] w-full px-space-lg py-space-lg"><div class="flex flex-col w-full">
+<!-- Demo State Controller Bar -->
+<div class="sticky top-16 z-30 mb-space-lg flex flex-wrap items-center justify-between gap-space-sm bg-surface-container-lowest p-space-sm shadow-sm rounded-lg">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">tune</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Simulator State Antarmuka:</span>
+</div>
+<div class="inline-flex rounded-lg bg-surface-container-low p-1 gap-1">
+<button class="state-pill-btn flex items-center gap-1.5 px-3 py-1 text-label-sm font-semibold rounded-lg bg-primary text-on-primary shadow-sm transition-all" id="btn-state-data" onclick="setScreenState('data-available')">
+<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+<span>Data Available (Default)</span>
+</button>
+<button class="state-pill-btn flex items-center gap-1.5 px-3 py-1 text-label-sm font-semibold rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" id="btn-state-loading" onclick="setScreenState('loading')">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Loading (Shimmer)</span>
+</button>
+<button class="state-pill-btn flex items-center gap-1.5 px-3 py-1 text-label-sm font-semibold rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" id="btn-state-empty" onclick="setScreenState('empty')">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span>Empty State</span>
+</button>
+<button class="state-pill-btn flex items-center gap-1.5 px-3 py-1 text-label-sm font-semibold rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" id="btn-state-error" onclick="setScreenState('error')">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span>Error State (GAS 504)</span>
+</button>
+</div>
+<div class="hidden xl:flex items-center gap-space-xs font-code-formula text-code-formula text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px] text-emerald-700">terminal</span>
+<span>gas.endpoint: getCourseWorkspace('MAT201')</span>
+</div>
+</div>
+<!-- STATE 1: DATA AVAILABLE (MAIN WORKSPACE) -->
+<div class="w-full flex flex-col space-y-space-lg" id="state-data-available">
+<!-- Breadcrumb -->
+<nav class="flex items-center gap-2 font-label-md text-label-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>LMS Matematika</span>
+</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Mata Kuliah Saya</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="font-semibold text-primary">MAT201 Kalkulus Multivariabel (A &amp; C)</span>
+</nav>
+<!-- Header Banner Card -->
+<section class="relative overflow-hidden rounded-lg bg-surface-container-lowest shadow-sm">
+<!-- Course track indicator ribbon -->
+<div class="h-1.5 w-full bg-primary-container"></div>
+<!-- Subtle math watermark in background -->
+<div class="absolute -right-8 -bottom-10 pointer-events-none opacity-[0.04] text-primary font-code-formula select-none text-[160px] leading-none">
+        ∬<sub>S</sub> F⋅ndS
+      </div>
+<div class="p-space-lg flex flex-col lg:flex-row lg:items-start lg:justify-between gap-space-lg relative z-10">
+<div class="space-y-space-sm max-w-3xl">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2.5 py-0.5 rounded-lg bg-primary-fixed text-on-primary-fixed font-code-formula text-label-sm font-semibold tracking-wide">MAT201</span>
+<span class="px-2.5 py-0.5 rounded-lg bg-surface-container-low text-tertiary font-label-sm font-semibold">4 SKS • Wajib Departemen</span>
+<span class="px-2.5 py-0.5 rounded-lg bg-emerald-50 text-emerald-800 font-label-sm font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+              Perkuliahan Aktif • Pertemuan Minggu 8/16
+            </span>
+</div>
+<div>
+<h1 class="font-headline-lg text-headline-lg text-primary font-bold tracking-tight">Kalkulus Multivariabel (Kelas A &amp; C)</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Teori dan aplikasi turunan parsial, integral lipat dua &amp; tiga, medan vektor, teorema Green, Stokes, dan Divergensi Gauss.
+            </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-2 gap-x-space-md pt-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">person_check</span>
+<span><strong class="text-on-surface">Dosen:</strong> Prof. Dr. Hendra Gunawan</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">schedule</span>
+<span>Senin 08:00 - 10:30 &amp; Rabu 13:00</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">meeting_room</span>
+<span>Gedung Math Lt. 3 - R. MIPA-301</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">group</span>
+<span>138 Terdaftar (Kelas A: 70, Kelas C: 68)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">badge</span>
+<span>Asisten: Farhan R., S.Mat.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">event</span>
+<span>Genap 2024/2025</span>
+</div>
+</div>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex flex-col sm:flex-row lg:flex-col gap-2 shrink-0 lg:min-w-[210px]">
+<button class="flex items-center justify-center gap-2 px-space-md py-2 bg-primary text-on-primary rounded-lg font-title-sm text-title-sm hover:bg-primary-container transition shadow-sm" onclick="triggerQuickAction('Materi')">
+<span class="material-symbols-outlined text-[18px]">upload_file</span>
+<span>+ Unggah Materi</span>
+</button>
+<button class="flex items-center justify-center gap-2 px-space-md py-2 bg-surface-container text-on-surface hover:bg-surface-container-high rounded-lg font-title-sm text-title-sm transition" onclick="triggerQuickAction('Tugas')">
+<span class="material-symbols-outlined text-[18px]">assignment_add</span>
+<span>+ Buat Tugas Baru</span>
+</button>
+<button class="flex items-center justify-center gap-2 px-space-md py-2 bg-surface-container-low text-secondary hover:bg-surface-container rounded-lg font-title-sm text-title-sm transition" onclick="openAttendanceModal()">
+<span class="material-symbols-outlined text-[18px]">qr_code_scanner</span>
+<span>Buka Presensi QR</span>
+</button>
+<button class="flex items-center justify-center gap-2 px-space-md py-2 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 rounded-lg font-title-sm text-title-sm transition" id="btn-sync-gas" onclick="syncWithGAS()">
+<span class="material-symbols-outlined text-[18px]" id="sync-icon">sync</span>
+<span>Sync Google Sheets</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Workspace Tabs Navigation -->
+<div class="bg-surface-container-lowest rounded-lg shadow-sm p-1 overflow-x-auto">
+<div class="flex items-center gap-1 min-w-max">
+<button class="workspace-tab px-4 py-2.5 rounded-lg font-title-sm text-title-sm font-semibold transition-all bg-primary-container text-on-primary" id="tab-nav-overview" onclick="switchTab('overview')">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">dashboard</span>
+            Ringkasan Kuliah
+          </span>
+</button>
+<button class="workspace-tab px-4 py-2.5 rounded-lg font-title-sm text-title-sm font-semibold transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low" id="tab-nav-materials" onclick="switchTab('materials')">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+            Materi &amp; Pustaka
+            <span class="px-1.5 py-0.2 rounded bg-surface-container text-on-surface-variant text-label-sm">14</span>
+</span>
+</button>
+<button class="workspace-tab px-4 py-2.5 rounded-lg font-title-sm text-title-sm font-semibold transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low" id="tab-nav-assignments" onclick="switchTab('assignments')">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">assignment</span>
+            Tugas &amp; Kuis
+            <span class="px-1.5 py-0.2 rounded bg-surface-container text-on-surface-variant text-label-sm">4</span>
+</span>
+</button>
+<button class="workspace-tab px-4 py-2.5 rounded-lg font-title-sm text-title-sm font-semibold transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low" id="tab-nav-submissions" onclick="switchTab('submissions')">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">inventory_2</span>
+            Pengumpulan
+            <span class="px-1.5 py-0.2 rounded bg-error-container text-on-error-container text-label-sm font-bold">38 Belum Dinilai</span>
+</span>
+</button>
+<button class="workspace-tab px-4 py-2.5 rounded-lg font-title-sm text-title-sm font-semibold transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low" id="tab-nav-grades" onclick="switchTab('grades')">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">grade</span>
+            Daftar Nilai (KHS)
+          </span>
+</button>
+<button class="workspace-tab px-4 py-2.5 rounded-lg font-title-sm text-title-sm font-semibold transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low" id="tab-nav-attendance" onclick="switchTab('attendance')">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">fact_check</span>
+            Presensi Pertemuan
+          </span>
+</button>
+<button class="workspace-tab px-4 py-2.5 rounded-lg font-title-sm text-title-sm font-semibold transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low" id="tab-nav-announcements" onclick="switchTab('announcements')">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">campaign</span>
+            Pengumuman
+            <span class="px-1.5 py-0.2 rounded bg-surface-container text-on-surface-variant text-label-sm">3</span>
+</span>
+</button>
+</div>
+</div>
+<!-- TAB 1: OVERVIEW -->
+<div class="workspace-panel flex flex-col space-y-space-lg" id="tab-content-overview">
+<!-- Progress Bar & Milestone Card -->
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs mb-space-sm">
+<div>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-outline">Progres Silabus Kurikulum</span>
+<h3 class="font-title-md text-title-md text-on-surface font-semibold">Tengah Semester Genap (Minggu 8 dari 16 Sesi)</h3>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-code-formula text-headline-sm font-bold text-primary">50%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Terselesaikan (UTS Menjelang)</span>
+</div>
+</div>
+<div class="w-full h-3 bg-surface-container-high rounded-full overflow-hidden flex">
+<div class="bg-primary h-full rounded-full transition-all duration-700" style="width: 50%;"></div>
+</div>
+<div class="flex justify-between items-center mt-2 text-label-sm font-label-sm text-on-surface-variant">
+<span>Sesi 01: Vektor R^3 &amp; Geometri Ruang</span>
+<span class="font-semibold text-primary">Sesi 08: Teorema Stokes &amp; Divergensi</span>
+<span>Sesi 16: UAS &amp; Evaluasi Akhir</span>
+</div>
+</div>
+<!-- Quick KPI Cards Grid -->
+<div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-space-md">
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm font-semibold">Total Mahasiswa</span>
+<span class="material-symbols-outlined text-[20px] text-secondary">groups</span>
+</div>
+<p class="font-headline-lg text-headline-lg font-bold text-on-surface mt-2">138</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">70 Kls A • 68 Kls C</p>
+</div>
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm font-semibold">Materi Terbit</span>
+<span class="material-symbols-outlined text-[20px] text-secondary">library_books</span>
+</div>
+<p class="font-headline-lg text-headline-lg font-bold text-on-surface mt-2">14</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Modul &amp; Diktat PDF</p>
+</div>
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm font-semibold">Tugas Aktif</span>
+<span class="material-symbols-outlined text-[20px] text-secondary">task_alt</span>
+</div>
+<p class="font-headline-lg text-headline-lg font-bold text-primary mt-2">4</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">1 Kuis Menanti Evaluasi</p>
+</div>
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm font-semibold">Rerata Tugas</span>
+<span class="material-symbols-outlined text-[20px] text-emerald-600">analytics</span>
+</div>
+<p class="font-headline-lg text-headline-lg font-bold text-emerald-800 mt-2">84.6<span class="text-title-sm font-normal text-on-surface-variant">/100</span></p>
+<p class="font-label-sm text-label-sm text-emerald-700 mt-1">↑ +3.2% vs Semester Lalu</p>
+</div>
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm col-span-2 md:col-span-1">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-sm text-label-sm font-semibold">Kehadiran Kelas</span>
+<span class="material-symbols-outlined text-[20px] text-primary">co_present</span>
+</div>
+<p class="font-headline-lg text-headline-lg font-bold text-primary mt-2">96.2%</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Total 8 Pertemuan</p>
+</div>
+</div>
+<!-- Two-column Workspace Section -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg">
+<!-- Left: Next Session Agenda & Math Formula Box -->
+<div class="lg:col-span-2 space-y-space-md">
+<!-- Next Agenda Card -->
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-outline">Agenda Sesi Mendatang</span>
+<span class="px-2 py-0.5 rounded-lg bg-surface-container text-primary font-label-sm font-semibold">Senin, 31 Maret 2025</span>
+</div>
+<h4 class="font-title-md text-title-md text-primary font-bold">Pertemuan 09: Teorema Divergensi Gauss &amp; Fluks Medan Vektor</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Membahas hubungan antara integral permukaan dari medan vektor atas permukaan tertutup dengan integral lipat tiga dari divergensi di dalam ruang benda padat.
+            </p>
+<!-- Embedded Mathematical Formulation Box -->
+<div class="mt-space-md p-space-md bg-surface-container-low rounded-lg border-l-4 border-primary">
+<span class="font-label-sm text-label-sm uppercase font-bold text-primary tracking-wide">Persamaan Inti Kuliah:</span>
+<div class="overflow-x-auto py-2">
+<div class="font-code-formula text-body-md text-on-surface text-center whitespace-nowrap">
+                  ∬<sub>∂V</sub> <strong class="text-primary">F</strong> ⋅ <strong class="text-secondary">n</strong> dS = ∭<sub>V</sub> (∇ ⋅ <strong class="text-primary">F</strong>) dV
+                </div>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center">
+                Diktat Hal. 142 • Latihan Mandiri 8.3 No. 1-14
+              </p>
+</div>
+<div class="mt-space-md flex flex-wrap items-center gap-space-sm pt-space-xs">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container text-on-surface font-title-sm text-title-sm hover:bg-surface-container-high transition" onclick="switchTab('materials')">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Buka Slide Presentasi Pertemuan 9</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-secondary font-title-sm text-title-sm hover:bg-surface-container transition" onclick="triggerQuickAction('Kuis')">
+<span class="material-symbols-outlined text-[16px]">add_task</span>
+<span>Jadwalkan Kuis Pre-Lecture</span>
+</button>
+</div>
+</div>
+<!-- Academic Performance Distribution Visual -->
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Distribusi Skor Tugas Mahasiswa (Tugas 1 - 4)</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Total 138 Mahasiswa</span>
+</div>
+<!-- Inline SVG Histogram Chart -->
+<div class="w-full h-44 flex items-end gap-3 pt-4 px-2">
+<div class="flex-1 flex flex-col items-center gap-1">
+<span class="font-code-formula text-label-sm text-on-surface-variant">4</span>
+<div class="w-full bg-surface-container-high rounded-t hover:bg-outline transition-all" style="height: 18px;" title="4 Mahasiswa (&lt;60)"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">&lt;60 (E/D)</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-1">
+<span class="font-code-formula text-label-sm text-on-surface-variant">11</span>
+<div class="w-full bg-secondary-fixed rounded-t hover:bg-secondary-fixed-dim transition-all" style="height: 42px;" title="11 Mahasiswa (60-69)"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">60-69 (C)</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-1">
+<span class="font-code-formula text-label-sm text-on-surface-variant">32</span>
+<div class="w-full bg-secondary-container text-on-secondary rounded-t hover:opacity-90 transition-all" style="height: 98px;" title="32 Mahasiswa (70-79)"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">70-79 (B/BC)</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-1">
+<span class="font-code-formula text-label-sm font-bold text-primary">64</span>
+<div class="w-full bg-primary rounded-t hover:bg-primary-container transition-all" style="height: 140px;" title="64 Mahasiswa (80-89)"></div>
+<span class="font-label-sm text-label-sm font-semibold text-primary mt-1">80-89 (AB/A)</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-1">
+<span class="font-code-formula text-label-sm font-bold text-emerald-800">27</span>
+<div class="w-full bg-emerald-700 rounded-t hover:bg-emerald-800 transition-all" style="height: 82px;" title="27 Mahasiswa (90-100)"></div>
+<span class="font-label-sm text-label-sm font-semibold text-emerald-800 mt-1">90-100 (A Murni)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Recent Submissions Grading Queue -->
+<div class="space-y-space-md">
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Antrean Penilaian</h4>
+<button class="font-label-sm text-label-sm font-semibold text-secondary hover:underline" onclick="switchTab('submissions')">Lihat Semua (38)</button>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-space-md">Pengumpulan berkas tugas terbaru yang memerlukan penelaahan dan feedback dosen/asisten:</p>
+<div class="space-y-space-xs">
+<div class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<p class="font-title-sm text-title-sm text-on-surface font-semibold truncate">Tugas 4 • Teorema Green</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Fariz Wicaksono (10122045) • Kls A</p>
+<span class="font-code-formula text-[11px] text-primary">PDF • 2.4 MB • 14 menit lalu</span>
+</div>
+<button class="px-2.5 py-1 rounded bg-primary text-on-primary font-label-sm text-label-sm font-semibold shrink-0 hover:bg-primary-container transition" onclick="openGradingModal('Fariz Wicaksono', '10122045', 'Tugas 4: Teorema Green')">
+                  Nilai
+                </button>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<p class="font-title-sm text-title-sm text-on-surface font-semibold truncate">Tugas 4 • Teorema Green</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Nabila Zahra (10122089) • Kls C</p>
+<span class="font-code-formula text-[11px] text-primary">PDF • 4.1 MB • 32 menit lalu</span>
+</div>
+<button class="px-2.5 py-1 rounded bg-primary text-on-primary font-label-sm text-label-sm font-semibold shrink-0 hover:bg-primary-container transition" onclick="openGradingModal('Nabila Zahra', '10122089', 'Tugas 4: Teorema Green')">
+                  Nilai
+                </button>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container transition flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<p class="font-title-sm text-title-sm text-on-surface font-semibold truncate">Tugas 4 • Teorema Green</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Arif Rahman (10122112) • Kls A</p>
+<span class="font-code-formula text-[11px] text-error font-medium">Terlambat 1 jam 12 menit</span>
+</div>
+<button class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold shrink-0 hover:bg-surface-container-high transition" onclick="openGradingModal('Arif Rahman', '10122112', 'Tugas 4: Teorema Green')">
+                  Periksa
+                </button>
+</div>
+</div>
+<!-- GAS Integration Meta Callout Card -->
+<div class="mt-space-md p-space-sm rounded-lg bg-surface-container-high/60">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-emerald-700">table_chart</span>
+<span class="font-label-sm text-label-sm font-bold">Sinkronisasi Spreadsheet Aktif</span>
+</div>
+<p class="font-code-formula text-[11px] text-on-surface-variant mt-1 leading-relaxed">
+                ID Sheet: <span class="text-primary font-semibold">1k_MAT201_Genap25_DB</span><br/>
+                Auto-sync nilai ke tab <span class="bg-surface-container px-1 rounded text-on-surface">Submissions</span> &amp; <span class="bg-surface-container px-1 rounded text-on-surface">Grades</span>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 2: MATERIALS (MATERI KULIAH) -->
+<div class="workspace-panel hidden flex flex-col space-y-space-md" id="tab-content-materials">
+<!-- Toolbar Filters -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-outline mr-2">Filter Sesi:</span>
+<button class="px-3 py-1 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-semibold">Semua Sesi (1-8)</button>
+<button class="px-3 py-1 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-semibold">Bab V: Integral Lipat</button>
+<button class="px-3 py-1 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-semibold">Bab VI: Kalkulus Vektor</button>
+<button class="px-3 py-1 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-semibold">Diktat Utama</button>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-1.5 px-3 py-1.5 bg-primary text-on-primary rounded-lg font-title-sm text-title-sm hover:bg-primary-container transition" onclick="triggerQuickAction('Materi')">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>Tambah Berkas Materi</span>
+</button>
+</div>
+</div>
+<!-- Materials List -->
+<div class="space-y-space-sm">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-space-md hover:shadow-md transition">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded bg-error/10 text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">picture_as_pdf</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-formula text-[11px] font-bold text-primary">SESI 08</span>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Modul 08: Teorema Green &amp; Permukaan Berorientasi</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                Konsep sirkulasi medan vektor, bentuk normal dan tangensial dari teorema Green, latihan integral kurva tertutup C.
+              </p>
+<div class="flex items-center gap-space-md mt-2 font-code-formula text-code-formula text-on-surface-variant">
+<span>Ukuran: 3.8 MB</span>
+<span>•</span>
+<span>Diunggah: 24 Mar 2025</span>
+<span>•</span>
+<span>Diunduh: 131 Mahasiswa</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-title-sm text-title-sm transition flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Lihat</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low text-primary hover:bg-surface-container font-title-sm text-title-sm transition flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>Unduh</span>
+</button>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-space-md hover:shadow-md transition">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded bg-error/10 text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">picture_as_pdf</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-formula text-[11px] font-bold text-primary">SESI 07</span>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Catatan Kuliah Minggu 7: Integral Lipat Tiga Koordinat Tabung &amp; Bola</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                Transformasi Jacobi dx dy dz = r dr dtheta dz dan rho^2 sin(phi) drho dphi dtheta beserta 6 contoh benda pejal.
+              </p>
+<div class="flex items-center gap-space-md mt-2 font-code-formula text-code-formula text-on-surface-variant">
+<span>Ukuran: 6.2 MB</span>
+<span>•</span>
+<span>Diunggah: 17 Mar 2025</span>
+<span>•</span>
+<span>Diunduh: 136 Mahasiswa</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-title-sm text-title-sm transition flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Lihat</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low text-primary hover:bg-surface-container font-title-sm text-title-sm transition flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>Unduh</span>
+</button>
+</div>
+</div>
+<!-- Item 3: Video Recording -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-space-md hover:shadow-md transition">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">smart_display</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-formula text-[11px] font-bold text-primary">REKAMAN RESMI</span>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Rekaman Kuliah Dosen Tamu: Teorema Stokes dalam Fisika Elektromagnetik</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                Penjelasan aplikasi persamaan Maxwell dan hukum induksi Faraday berbasis perumusan kalkulus vektor ruang oleh Dr. R. Pratama.
+              </p>
+<div class="flex items-center gap-space-md mt-2 font-code-formula text-code-formula text-on-surface-variant">
+<span>Tautan Stream YouTube FMIPA</span>
+<span>•</span>
+<span>Durasi: 1j 42m</span>
+<span>•</span>
+<span>Ditonton: 184 kali</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<a class="px-3 py-1.5 rounded-lg bg-secondary text-on-secondary font-title-sm text-title-sm transition flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+<span>Buka Video Kuliah</span>
+</a>
+</div>
+</div>
+<!-- Item 4: Problem Set -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-space-md hover:shadow-md transition">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded bg-tertiary-container text-on-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">quiz</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-formula text-[11px] font-bold text-primary">BANK SOAL</span>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Kompilasi Soal Latihan Mandiri Menjelang Ujian Tengah Semester (UTS)</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                30 nomor soal bertipe analisis dan pembuktian matematis lengkap dengan petunjuk pengerjaan (hint) kunci jawaban terpilih.
+              </p>
+<div class="flex items-center gap-space-md mt-2 font-code-formula text-code-formula text-on-surface-variant">
+<span>Ukuran: 1.4 MB (PDF)</span>
+<span>•</span>
+<span>Diperbarui: Kemarin</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-title-sm text-title-sm transition flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Buka Dokumen</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 3: ASSIGNMENTS (TUGAS & KUIS) -->
+<div class="workspace-panel hidden flex flex-col space-y-space-md" id="tab-content-assignments">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<h3 class="font-title-md text-title-md font-bold text-on-surface">Daftar Tugas Perkuliahan &amp; Evaluasi Berkala</h3>
+<button class="inline-flex items-center gap-2 px-space-md py-2 bg-primary text-on-primary rounded-lg font-title-sm text-title-sm hover:bg-primary-container transition shadow-sm" onclick="triggerQuickAction('Tugas')">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>+ Buat Tugas / Kuis Baru</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Assignment Card 1 (Active) -->
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm border-t-4 border-primary flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-label-sm font-bold uppercase">Sedang Berjalan</span>
+<span class="font-code-formula text-label-sm text-error font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">timer</span>
+                Tenggat: 28 Mar 2025, 23:59 WIB
+              </span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-bold mt-space-sm">Tugas 4: Teorema Green &amp; Teorema Stokes</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Penyelesaian 5 problem pembuktian kurva tertutup sederhana orientasi positif dan rotasi curl medan vektor gaya konservatif.
+            </p>
+<div class="mt-space-md p-space-sm bg-surface-container-low rounded-lg space-y-1.5">
+<div class="flex justify-between text-label-sm font-label-sm">
+<span class="text-on-surface-variant">Status Pengumpulan Mahasiswa</span>
+<span class="font-bold text-primary">112 dari 138 (81.1%)</span>
+</div>
+<div class="w-full h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 81.1%;"></div>
+</div>
+<div class="flex justify-between text-[11px] font-code-formula text-on-surface-variant pt-1">
+<span class="text-emerald-800 font-semibold">74 Sudah Dinilai</span>
+<span class="text-error font-semibold">38 Butuh Penilaian</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Bobot: 5% Nilai Akhir</span>
+<div class="flex gap-2">
+<button class="px-3 py-1.5 rounded-lg bg-primary text-on-primary font-title-sm text-title-sm hover:bg-primary-container transition" onclick="switchTab('submissions')">
+                Periksa Berkas (38)
+              </button>
+</div>
+</div>
+</div>
+<!-- Assignment Card 2 (Scheduled Quiz) -->
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm border-t-4 border-secondary flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-sm font-bold uppercase">Terjadwal Daring</span>
+<span class="font-code-formula text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">event</span>
+                Pelaksanaan: 02 Apr 2025, 10:00 WIB
+              </span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-bold mt-space-sm">Kuis Daring 2: Integral Lipat Dua dan Tiga</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Kuis format pilihan ganda dan esai numerik dengan sistem acak butir soal melalui portal LMS FMIPA durasi 60 menit.
+            </p>
+<div class="mt-space-md p-space-sm bg-surface-container-low rounded-lg space-y-1.5">
+<div class="flex justify-between text-label-sm font-label-sm">
+<span class="text-on-surface-variant">Kesiapan Butir Soal</span>
+<span class="font-bold text-secondary">20 Soal Terverifikasi</span>
+</div>
+<div class="w-full h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 100%;"></div>
+</div>
+<div class="flex justify-between text-[11px] font-code-formula text-on-surface-variant pt-1">
+<span>Password Kuis: TERKUNCI</span>
+<span class="text-emerald-700">Bank Soal Siap</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Bobot: 10% Nilai Akhir</span>
+<div class="flex gap-2">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-title-sm text-title-sm transition">
+                Sunting Soal
+              </button>
+</div>
+</div>
+</div>
+<!-- Assignment Card 3 (Completed) -->
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm border-t-4 border-outline flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm font-bold uppercase">Selesai &amp; Dinilai</span>
+<span class="font-code-formula text-label-sm text-on-surface-variant">Selesai 14 Mar 2025</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-bold mt-space-sm">Tugas 3: Turunan Berarah &amp; Gradien Medan Skalar</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Analisis laju perubahan maksimum pada fungsi dua variabel dan bidang singgung kurva ketinggian.
+            </p>
+<div class="mt-space-md p-space-sm bg-surface-container-low rounded-lg space-y-1">
+<div class="flex justify-between text-label-sm font-label-sm">
+<span class="text-on-surface-variant">138/138 Dinilai Lengkap</span>
+<span class="font-bold text-emerald-800">Rerata: 87.2</span>
+</div>
+<div class="w-full h-2 bg-emerald-600 rounded-full"></div>
+</div>
+</div>
+<div class="mt-space-md flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Nilai Tersimpan di Sheet</span>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-primary font-title-sm text-title-sm hover:bg-surface-container-high transition" onclick="switchTab('grades')">
+              Buka Rekap Nilai
+            </button>
+</div>
+</div>
+<!-- Assignment Card 4 (Past Quiz) -->
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm border-t-4 border-outline flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm font-bold uppercase">Selesai</span>
+<span class="font-code-formula text-label-sm text-on-surface-variant">Selesai 03 Mar 2025</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-bold mt-space-sm">Kuis Daring 1: Limit &amp; Kekontinuan Fungsi Peubah Banyak</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Evaluasi konsep dasar limit lintasan, eksistensi limit dan aplikasi pada perambatan gelombang.
+            </p>
+<div class="mt-space-md p-space-sm bg-surface-container-low rounded-lg space-y-1">
+<div class="flex justify-between text-label-sm font-label-sm">
+<span class="text-on-surface-variant">137 Peserta Mengerjakan</span>
+<span class="font-bold text-emerald-800">Rerata: 81.4</span>
+</div>
+<div class="w-full h-2 bg-emerald-600 rounded-full"></div>
+</div>
+</div>
+<div class="mt-space-md flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">1 Mahasiswa Izin Sakit</span>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-primary font-title-sm text-title-sm hover:bg-surface-container-high transition" onclick="switchTab('grades')">
+              Buka Rekap Nilai
+            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 4: SUBMISSIONS (PENGUMPULAN BERKAS) -->
+<div class="workspace-panel hidden flex flex-col space-y-space-md" id="tab-content-submissions">
+<!-- Filter and Action Bar -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<div class="flex items-center gap-2 mr-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">filter_alt</span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-outline">Filter Data:</span>
+</div>
+<!-- Class Filter -->
+<div class="inline-flex rounded-lg bg-surface-container-low p-1">
+<button class="sub-class-btn px-3 py-1 text-label-sm font-semibold rounded-lg bg-primary text-on-primary" id="btn-sub-all" onclick="filterSubmissionsClass('all')">Semua (138)</button>
+<button class="sub-class-btn px-3 py-1 text-label-sm font-semibold rounded-lg text-on-surface-variant hover:text-on-surface" id="btn-sub-A" onclick="filterSubmissionsClass('A')">Kelas A (70)</button>
+<button class="sub-class-btn px-3 py-1 text-label-sm font-semibold rounded-lg text-on-surface-variant hover:text-on-surface" id="btn-sub-C" onclick="filterSubmissionsClass('C')">Kelas C (68)</button>
+</div>
+<!-- Status Filter -->
+<select class="px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface font-title-sm text-title-sm focus:outline-none focus:ring-2 focus:ring-secondary" id="select-status-filter" onchange="filterSubmissionsStatus(this.value)">
+<option value="all">Semua Status</option>
+<option selected="" value="pending">Belum Dinilai (38)</option>
+<option value="graded">Sudah Dinilai (74)</option>
+<option value="late">Terlambat Mengumpulkan (6)</option>
+</select>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-4 py-2 rounded-lg bg-emerald-800 text-on-primary font-title-sm text-title-sm font-semibold flex items-center gap-2 hover:bg-emerald-700 transition" onclick="saveAllPendingGrades()">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Simpan Semua Nilai ke Sheets</span>
+</button>
+</div>
+</div>
+<!-- Submissions Table -->
+<div class="bg-surface-container-lowest rounded-lg shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low font-label-sm text-label-sm text-outline uppercase tracking-wider">
+<th class="py-3 px-4 font-semibold">Mahasiswa</th>
+<th class="py-3 px-4 font-semibold">Kelas</th>
+<th class="py-3 px-4 font-semibold">Tugas</th>
+<th class="py-3 px-4 font-semibold">Waktu Unggah</th>
+<th class="py-3 px-4 font-semibold">Berkas Mahasiswa</th>
+<th class="py-3 px-4 font-semibold text-center w-36">Input Skor (0-100)</th>
+<th class="py-3 px-4 font-semibold text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high font-body-sm text-body-sm text-on-surface" id="submissions-table-body">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/50 transition">
+<td class="py-3 px-4">
+<div class="font-title-sm text-title-sm font-semibold text-on-surface">Fariz Wicaksono</div>
+<div class="font-code-formula text-[12px] text-on-surface-variant">NIM: 10122045</div>
+</td>
+<td class="py-3 px-4">
+<span class="px-2 py-0.5 rounded bg-surface-container font-semibold text-label-sm">Kelas A</span>
+</td>
+<td class="py-3 px-4">
+<div class="font-semibold text-primary">Tugas 4</div>
+<div class="text-label-sm text-on-surface-variant">Teorema Green &amp; Stokes</div>
+</td>
+<td class="py-3 px-4 font-code-formula text-code-formula text-on-surface-variant">
+                  28 Mar 2025 • 22:15 WIB
+                </td>
+<td class="py-3 px-4">
+<a class="inline-flex items-center gap-1.5 text-secondary hover:underline font-semibold font-code-formula text-code-formula" href="#">
+<span class="material-symbols-outlined text-[16px]">description</span>
+<span>T4_10122045_Fariz.pdf</span>
+</a>
+</td>
+<td class="py-3 px-4 text-center">
+<input class="w-20 px-2 py-1 text-center font-code-formula font-bold rounded bg-surface-container-low text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary" id="grade-input-10122045" max="100" min="0" type="number" value="88"/>
+</td>
+<td class="py-3 px-4 text-right">
+<button class="px-3 py-1 rounded bg-primary text-on-primary text-label-sm font-semibold hover:bg-primary-container transition" onclick="saveSingleGrade('10122045', 'Fariz Wicaksono')">
+                    Simpan Nilai
+                  </button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/50 transition">
+<td class="py-3 px-4">
+<div class="font-title-sm text-title-sm font-semibold text-on-surface">Nabila Zahra</div>
+<div class="font-code-formula text-[12px] text-on-surface-variant">NIM: 10122089</div>
+</td>
+<td class="py-3 px-4">
+<span class="px-2 py-0.5 rounded bg-surface-container font-semibold text-label-sm">Kelas C</span>
+</td>
+<td class="py-3 px-4">
+<div class="font-semibold text-primary">Tugas 4</div>
+<div class="text-label-sm text-on-surface-variant">Teorema Green &amp; Stokes</div>
+</td>
+<td class="py-3 px-4 font-code-formula text-code-formula text-on-surface-variant">
+                  28 Mar 2025 • 23:04 WIB
+                </td>
+<td class="py-3 px-4">
+<a class="inline-flex items-center gap-1.5 text-secondary hover:underline font-semibold font-code-formula text-code-formula" href="#">
+<span class="material-symbols-outlined text-[16px]">description</span>
+<span>T4_10122089_Nabila.pdf</span>
+</a>
+</td>
+<td class="py-3 px-4 text-center">
+<input class="w-20 px-2 py-1 text-center font-code-formula font-bold rounded bg-surface-container-low text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary" id="grade-input-10122089" max="100" min="0" type="number" value="95"/>
+</td>
+<td class="py-3 px-4 text-right">
+<button class="px-3 py-1 rounded bg-primary text-on-primary text-label-sm font-semibold hover:bg-primary-container transition" onclick="saveSingleGrade('10122089', 'Nabila Zahra')">
+                    Simpan Nilai
+                  </button>
+</td>
+</tr>
+<!-- Row 3 (Late submission) -->
+<tr class="hover:bg-surface-container-low/50 transition bg-error-container/20">
+<td class="py-3 px-4">
+<div class="font-title-sm text-title-sm font-semibold text-on-surface">Arif Rahman Hakim</div>
+<div class="font-code-formula text-[12px] text-on-surface-variant">NIM: 10122112</div>
+</td>
+<td class="py-3 px-4">
+<span class="px-2 py-0.5 rounded bg-surface-container font-semibold text-label-sm">Kelas A</span>
+</td>
+<td class="py-3 px-4">
+<div class="font-semibold text-primary">Tugas 4</div>
+<span class="px-1.5 py-0.5 rounded bg-error/10 text-error font-semibold text-[11px]">Terlambat 1j 12m</span>
+</td>
+<td class="py-3 px-4 font-code-formula text-code-formula text-error font-medium">
+                  29 Mar 2025 • 01:12 WIB
+                </td>
+<td class="py-3 px-4">
+<a class="inline-flex items-center gap-1.5 text-secondary hover:underline font-semibold font-code-formula text-code-formula" href="#">
+<span class="material-symbols-outlined text-[16px]">description</span>
+<span>T4_10122112_Arif.pdf</span>
+</a>
+</td>
+<td class="py-3 px-4 text-center">
+<input class="w-20 px-2 py-1 text-center font-code-formula font-bold rounded bg-surface-container-low text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary" id="grade-input-10122112" max="100" min="0" type="number" value="78"/>
+</td>
+<td class="py-3 px-4 text-right">
+<button class="px-3 py-1 rounded bg-primary text-on-primary text-label-sm font-semibold hover:bg-primary-container transition" onclick="saveSingleGrade('10122112', 'Arif Rahman Hakim')">
+                    Simpan Nilai
+                  </button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/50 transition">
+<td class="py-3 px-4">
+<div class="font-title-sm text-title-sm font-semibold text-on-surface">Dewi Ayu Lestari</div>
+<div class="font-code-formula text-[12px] text-on-surface-variant">NIM: 10122014</div>
+</td>
+<td class="py-3 px-4">
+<span class="px-2 py-0.5 rounded bg-surface-container font-semibold text-label-sm">Kelas C</span>
+</td>
+<td class="py-3 px-4">
+<div class="font-semibold text-primary">Tugas 4</div>
+<div class="text-label-sm text-on-surface-variant">Teorema Green &amp; Stokes</div>
+</td>
+<td class="py-3 px-4 font-code-formula text-code-formula text-on-surface-variant">
+                  28 Mar 2025 • 21:40 WIB
+                </td>
+<td class="py-3 px-4">
+<a class="inline-flex items-center gap-1.5 text-secondary hover:underline font-semibold font-code-formula text-code-formula" href="#">
+<span class="material-symbols-outlined text-[16px]">description</span>
+<span>T4_10122014_Dewi.pdf</span>
+</a>
+</td>
+<td class="py-3 px-4 text-center">
+<input class="w-20 px-2 py-1 text-center font-code-formula font-bold rounded bg-surface-container-low text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary" id="grade-input-10122014" max="100" min="0" placeholder="Skor" type="number"/>
+</td>
+<td class="py-3 px-4 text-right">
+<button class="px-3 py-1 rounded bg-primary text-on-primary text-label-sm font-semibold hover:bg-primary-container transition" onclick="saveSingleGrade('10122014', 'Dewi Ayu Lestari')">
+                    Simpan Nilai
+                  </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-space-sm bg-surface-container-low flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Menampilkan 4 dari 38 antrean pengumpulan Tugas 4</span>
+<div class="flex items-center gap-2">
+<button class="px-2.5 py-1 rounded bg-surface-container text-on-surface disabled:opacity-50" disabled="">Sebelumnya</button>
+<span class="font-semibold text-primary">Halaman 1 / 10</span>
+<button class="px-2.5 py-1 rounded bg-surface-container text-on-surface hover:bg-surface-container-high">Berikutnya</button>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 5: GRADES (DAFTAR NILAI / KHS REKAP) -->
+<div class="workspace-panel hidden flex flex-col space-y-space-md" id="tab-content-grades">
+<!-- Toolbar -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<h3 class="font-title-md text-title-md font-bold text-on-surface">Buku Nilai Sementara &amp; Prediksi Huruf Mutu</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kalkulasi berbobot: Tugas Rata-rata 25%, Kuis 15%, UTS 30%, UAS 30%</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-3 py-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-title-sm text-title-sm transition flex items-center gap-1.5" onclick="exportToSheetsModal()">
+<span class="material-symbols-outlined text-[18px] text-emerald-700">file_download</span>
+<span>Ekspor ke Sheets</span>
+</button>
+<button class="px-4 py-2 rounded-lg bg-primary text-on-primary hover:bg-primary-container font-title-sm text-title-sm transition flex items-center gap-1.5" onclick="syncWithGAS()">
+<span class="material-symbols-outlined text-[18px]">sync</span>
+<span>Sinkronisasi Nilai Akhir</span>
+</button>
+</div>
+</div>
+<!-- Gradebook Table -->
+<div class="bg-surface-container-lowest rounded-lg shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low font-label-sm text-label-sm text-outline uppercase tracking-wider">
+<th class="py-3 px-4 font-semibold">NIM</th>
+<th class="py-3 px-4 font-semibold">Nama Lengkap Mahasiswa</th>
+<th class="py-3 px-3 font-semibold text-right">T1 (5%)</th>
+<th class="py-3 px-3 font-semibold text-right">T2 (5%)</th>
+<th class="py-3 px-3 font-semibold text-right">T3 (5%)</th>
+<th class="py-3 px-3 font-semibold text-right">T4 (5%)</th>
+<th class="py-3 px-3 font-semibold text-right">Kuis 1 (10%)</th>
+<th class="py-3 px-3 font-semibold text-right">UTS (30%)</th>
+<th class="py-3 px-4 font-semibold text-right bg-primary-container/10 text-primary">Skor Sementara</th>
+<th class="py-3 px-4 font-semibold text-center">Prediksi Grade</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high font-body-sm text-body-sm font-code-formula">
+<!-- Student 1 -->
+<tr class="hover:bg-surface-container-low/50 transition">
+<td class="py-3 px-4 font-semibold text-primary">10122001</td>
+<td class="py-3 px-4 font-body-md font-medium text-on-surface">Aditya Pratama</td>
+<td class="py-3 px-3 text-right">90</td>
+<td class="py-3 px-3 text-right">85</td>
+<td class="py-3 px-3 text-right">92</td>
+<td class="py-3 px-3 text-right">88</td>
+<td class="py-3 px-3 text-right">82</td>
+<td class="py-3 px-3 text-right text-on-surface-variant italic">-</td>
+<td class="py-3 px-4 text-right font-bold text-primary bg-primary-container/5">87.4</td>
+<td class="py-3 px-4 text-center">
+<span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-bold text-label-sm">A</span>
+</td>
+</tr>
+<!-- Student 2 -->
+<tr class="hover:bg-surface-container-low/50 transition">
+<td class="py-3 px-4 font-semibold text-primary">10122014</td>
+<td class="py-3 px-4 font-body-md font-medium text-on-surface">Dewi Ayu Lestari</td>
+<td class="py-3 px-3 text-right">75</td>
+<td class="py-3 px-3 text-right">80</td>
+<td class="py-3 px-3 text-right">78</td>
+<td class="py-3 px-3 text-right">82</td>
+<td class="py-3 px-3 text-right">70</td>
+<td class="py-3 px-3 text-right text-on-surface-variant italic">-</td>
+<td class="py-3 px-4 text-right font-bold text-primary bg-primary-container/5">76.3</td>
+<td class="py-3 px-4 text-center">
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-bold text-label-sm">B</span>
+</td>
+</tr>
+<!-- Student 3 -->
+<tr class="hover:bg-surface-container-low/50 transition">
+<td class="py-3 px-4 font-semibold text-primary">10122045</td>
+<td class="py-3 px-4 font-body-md font-medium text-on-surface">Fariz Wicaksono</td>
+<td class="py-3 px-3 text-right">95</td>
+<td class="py-3 px-3 text-right">92</td>
+<td class="py-3 px-3 text-right">98</td>
+<td class="py-3 px-3 text-right">88</td>
+<td class="py-3 px-3 text-right">90</td>
+<td class="py-3 px-3 text-right text-on-surface-variant italic">-</td>
+<td class="py-3 px-4 text-right font-bold text-primary bg-primary-container/5">92.6</td>
+<td class="py-3 px-4 text-center">
+<span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-bold text-label-sm">A</span>
+</td>
+</tr>
+<!-- Student 4 -->
+<tr class="hover:bg-surface-container-low/50 transition">
+<td class="py-3 px-4 font-semibold text-primary">10122089</td>
+<td class="py-3 px-4 font-body-md font-medium text-on-surface">Nabila Zahra</td>
+<td class="py-3 px-3 text-right">100</td>
+<td class="py-3 px-3 text-right">96</td>
+<td class="py-3 px-3 text-right">94</td>
+<td class="py-3 px-3 text-right">95</td>
+<td class="py-3 px-3 text-right">98</td>
+<td class="py-3 px-3 text-right text-on-surface-variant italic">-</td>
+<td class="py-3 px-4 text-right font-bold text-primary bg-primary-container/5">96.8</td>
+<td class="py-3 px-4 text-center">
+<span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-bold text-label-sm">A</span>
+</td>
+</tr>
+<!-- Student 5 -->
+<tr class="hover:bg-surface-container-low/50 transition">
+<td class="py-3 px-4 font-semibold text-primary">10122112</td>
+<td class="py-3 px-4 font-body-md font-medium text-on-surface">Arif Rahman Hakim</td>
+<td class="py-3 px-3 text-right">80</td>
+<td class="py-3 px-3 text-right">74</td>
+<td class="py-3 px-3 text-right">85</td>
+<td class="py-3 px-3 text-right">78</td>
+<td class="py-3 px-3 text-right">65</td>
+<td class="py-3 px-3 text-right text-on-surface-variant italic">-</td>
+<td class="py-3 px-4 text-right font-bold text-primary bg-primary-container/5">75.8</td>
+<td class="py-3 px-4 text-center">
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-bold text-label-sm">B</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- TAB 6: ATTENDANCE (PRESENSI PERTEMUAN) -->
+<div class="workspace-panel hidden flex flex-col space-y-space-md" id="tab-content-attendance">
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<h3 class="font-title-md text-title-md font-bold text-on-surface">Matriks Presensi 16 Pertemuan Perkuliahan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rerata kehadiran semester berjalan: <strong class="text-primary">96.2%</strong> (Minimal kelayakan ujian: 80%)</p>
+</div>
+<button class="px-4 py-2 rounded-lg bg-primary text-on-primary font-title-sm text-title-sm font-semibold flex items-center gap-2 hover:bg-primary-container transition shadow-sm" onclick="openAttendanceModal()">
+<span class="material-symbols-outlined text-[18px]">qr_code</span>
+<span>Buka QR Presensi Sesi 8</span>
+</button>
+</div>
+<!-- 16-Session Visual Matrix Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-space-sm">
+<!-- Session 1 to 8: Completed -->
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm border-b-2 border-emerald-600">
+<div class="font-code-formula text-[11px] text-on-surface-variant">SESI 01</div>
+<div class="font-title-sm text-title-sm font-bold text-on-surface mt-0.5">03 Feb</div>
+<div class="font-label-sm text-label-sm text-emerald-800 font-semibold mt-1">98% Hadir</div>
+<span class="text-[10px] text-outline">135/138 mhs</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm border-b-2 border-emerald-600">
+<div class="font-code-formula text-[11px] text-on-surface-variant">SESI 02</div>
+<div class="font-title-sm text-title-sm font-bold text-on-surface mt-0.5">10 Feb</div>
+<div class="font-label-sm text-label-sm text-emerald-800 font-semibold mt-1">97% Hadir</div>
+<span class="text-[10px] text-outline">134/138 mhs</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm border-b-2 border-emerald-600">
+<div class="font-code-formula text-[11px] text-on-surface-variant">SESI 03</div>
+<div class="font-title-sm text-title-sm font-bold text-on-surface mt-0.5">17 Feb</div>
+<div class="font-label-sm text-label-sm text-emerald-800 font-semibold mt-1">95% Hadir</div>
+<span class="text-[10px] text-outline">131/138 mhs</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm border-b-2 border-emerald-600">
+<div class="font-code-formula text-[11px] text-on-surface-variant">SESI 04</div>
+<div class="font-title-sm text-title-sm font-bold text-on-surface mt-0.5">24 Feb</div>
+<div class="font-label-sm text-label-sm text-emerald-800 font-semibold mt-1">96% Hadir</div>
+<span class="text-[10px] text-outline">133/138 mhs</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm border-b-2 border-emerald-600">
+<div class="font-code-formula text-[11px] text-on-surface-variant">SESI 05</div>
+<div class="font-title-sm text-title-sm font-bold text-on-surface mt-0.5">03 Mar</div>
+<div class="font-label-sm text-label-sm text-emerald-800 font-semibold mt-1">97% Hadir</div>
+<span class="text-[10px] text-outline">134/138 mhs</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm border-b-2 border-emerald-600">
+<div class="font-code-formula text-[11px] text-on-surface-variant">SESI 06</div>
+<div class="font-title-sm text-title-sm font-bold text-on-surface mt-0.5">10 Mar</div>
+<div class="font-label-sm text-label-sm text-emerald-800 font-semibold mt-1">94% Hadir</div>
+<span class="text-[10px] text-outline">130/138 mhs</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm border-b-2 border-emerald-600">
+<div class="font-code-formula text-[11px] text-on-surface-variant">SESI 07</div>
+<div class="font-title-sm text-title-sm font-bold text-on-surface mt-0.5">17 Mar</div>
+<div class="font-label-sm text-label-sm text-emerald-800 font-semibold mt-1">96% Hadir</div>
+<span class="text-[10px] text-outline">132/138 mhs</span>
+</div>
+<!-- Active Session 8 -->
+<div class="bg-primary text-on-primary p-3 rounded-lg shadow-md border-b-2 border-emerald-400">
+<div class="font-code-formula text-[11px] text-primary-fixed">SESI 08 (HARI INI)</div>
+<div class="font-title-sm text-title-sm font-bold mt-0.5">24 Mar</div>
+<div class="font-label-sm text-label-sm font-bold text-emerald-300 mt-1">QR Aktif</div>
+<span class="text-[10px] text-primary-fixed">128 tercatat</span>
+</div>
+<!-- Upcoming Sessions 9 to 16 -->
+<div class="bg-surface-container p-3 rounded-lg text-on-surface-variant opacity-60">
+<div class="font-code-formula text-[11px]">SESI 09</div>
+<div class="font-title-sm text-title-sm font-medium mt-0.5">31 Mar</div>
+<div class="text-[11px] mt-1">Akan Datang</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg text-on-surface-variant opacity-60">
+<div class="font-code-formula text-[11px]">SESI 10</div>
+<div class="font-title-sm text-title-sm font-medium mt-0.5">07 Apr</div>
+<div class="text-[11px] mt-1">Akan Datang</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg text-on-surface-variant opacity-60">
+<div class="font-code-formula text-[11px]">SESI 11</div>
+<div class="font-title-sm text-title-sm font-medium mt-0.5">14 Apr</div>
+<div class="text-[11px] mt-1">Akan Datang</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg text-on-surface-variant opacity-60">
+<div class="font-code-formula text-[11px]">SESI 12</div>
+<div class="font-title-sm text-title-sm font-medium mt-0.5">21 Apr</div>
+<div class="text-[11px] mt-1">Akan Datang</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg text-on-surface-variant opacity-60">
+<div class="font-code-formula text-[11px]">SESI 13</div>
+<div class="font-title-sm text-title-sm font-medium mt-0.5">28 Apr</div>
+<div class="text-[11px] mt-1">Akan Datang</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg text-on-surface-variant opacity-60">
+<div class="font-code-formula text-[11px]">SESI 14</div>
+<div class="font-title-sm text-title-sm font-medium mt-0.5">05 Mei</div>
+<div class="text-[11px] mt-1">Akan Datang</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg text-on-surface-variant opacity-60">
+<div class="font-code-formula text-[11px]">SESI 15</div>
+<div class="font-title-sm text-title-sm font-medium mt-0.5">12 Mei</div>
+<div class="text-[11px] mt-1">Akan Datang</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg text-on-surface-variant opacity-60">
+<div class="font-code-formula text-[11px]">SESI 16</div>
+<div class="font-title-sm text-title-sm font-medium mt-0.5">19 Mei</div>
+<div class="text-[11px] mt-1">UAS Evaluasi</div>
+</div>
+</div>
+</div>
+<!-- TAB 7: ANNOUNCEMENTS (PENGUMUMAN KULIAH) -->
+<div class="workspace-panel hidden flex flex-col space-y-space-md" id="tab-content-announcements">
+<!-- Compose Form Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm">
+<h4 class="font-title-md text-title-md font-bold text-on-surface mb-2">Buat Pengumuman Baru ke Seluruh Mahasiswa</h4>
+<div class="space-y-space-xs">
+<input class="w-full px-3 py-2 rounded-lg bg-surface-container-low text-on-surface font-title-sm text-title-sm focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Judul Pengumuman (e.g., Jadwal Kuliah Pengganti &amp; Remedial Kuis 1)..." type="text"/>
+<textarea class="w-full px-3 py-2 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Tuliskan detail informasi, instruksi ruangan, dan lampiran tautan di sini..." rows="3"></textarea>
+<div class="flex items-center justify-between pt-1">
+<label class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface-variant">
+<input checked="" class="rounded text-primary" type="checkbox"/>
+<span>Kirimkan juga notifikasi ke email institusi mahasiswa</span>
+</label>
+<button class="px-4 py-2 rounded-lg bg-primary text-on-primary font-title-sm text-title-sm font-semibold hover:bg-primary-container transition" onclick="publishAnnouncementNotice()">
+              Publikasikan Pengumuman
+            </button>
+</div>
+</div>
+</div>
+<!-- Published Announcements List -->
+<div class="space-y-space-sm">
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="px-2 py-0.5 rounded bg-surface-container font-code-formula text-[11px] font-bold text-primary">PENGUMUMAN RESMI</span>
+<span class="font-label-sm text-label-sm">Diterbitkan 20 Mar 2025 • 09:15 WIB</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-bold">Jadwal Kuliah Pengganti &amp; Remedial Kuis 1</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+            Diberitahukan kepada seluruh mahasiswa peserta mata kuliah Kalkulus Multivariabel Kelas A dan C, bahwa sesi pengganti libur nasional akan diadakan pada hari Sabtu, 29 Maret 2025 pukul 09.00 - 11.30 WIB via Zoom Meeting. Remedial Kuis 1 dibuka pada hari yang sama.
+          </p>
+<div class="mt-space-sm flex items-center gap-2 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">account_circle</span>
+<span>Ditulis oleh: Prof. Dr. Hendra Gunawan, M.Sc.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- STATE 2: LOADING SHIMMER SKELETON STATE -->
+<div class="hidden w-full flex flex-col space-y-space-lg animate-pulse" id="state-loading">
+<!-- Breadcrumb Skeleton -->
+<div class="flex items-center gap-2">
+<div class="h-4 w-28 bg-surface-container-high rounded"></div>
+<div class="h-4 w-4 bg-surface-container-high rounded"></div>
+<div class="h-4 w-32 bg-surface-container-high rounded"></div>
+<div class="h-4 w-4 bg-surface-container-high rounded"></div>
+<div class="h-4 w-48 bg-surface-container-high rounded"></div>
+</div>
+<!-- Header Banner Skeleton -->
+<div class="rounded-lg bg-surface-container-lowest p-space-lg shadow-sm space-y-4">
+<div class="flex gap-2">
+<div class="h-6 w-20 bg-surface-container-high rounded"></div>
+<div class="h-6 w-36 bg-surface-container-high rounded"></div>
+<div class="h-6 w-44 bg-surface-container-high rounded"></div>
+</div>
+<div class="h-8 w-2/3 bg-surface-container-high rounded"></div>
+<div class="h-4 w-1/2 bg-surface-container-high rounded"></div>
+<div class="grid grid-cols-3 gap-4 pt-2">
+<div class="h-5 bg-surface-container-high rounded"></div>
+<div class="h-5 bg-surface-container-high rounded"></div>
+<div class="h-5 bg-surface-container-high rounded"></div>
+</div>
+</div>
+<!-- Tabs Skeleton -->
+<div class="bg-surface-container-lowest p-2 rounded-lg flex gap-2">
+<div class="h-10 w-32 bg-surface-container-high rounded"></div>
+<div class="h-10 w-32 bg-surface-container-high rounded"></div>
+<div class="h-10 w-32 bg-surface-container-high rounded"></div>
+<div class="h-10 w-32 bg-surface-container-high rounded"></div>
+</div>
+<!-- Cards Grid Skeleton -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-md">
+<div class="h-28 bg-surface-container-lowest rounded-lg p-4 space-y-2">
+<div class="h-4 w-24 bg-surface-container-high rounded"></div>
+<div class="h-8 w-16 bg-surface-container-high rounded"></div>
+</div>
+<div class="h-28 bg-surface-container-lowest rounded-lg p-4 space-y-2">
+<div class="h-4 w-24 bg-surface-container-high rounded"></div>
+<div class="h-8 w-16 bg-surface-container-high rounded"></div>
+</div>
+<div class="h-28 bg-surface-container-lowest rounded-lg p-4 space-y-2">
+<div class="h-4 w-24 bg-surface-container-high rounded"></div>
+<div class="h-8 w-16 bg-surface-container-high rounded"></div>
+</div>
+<div class="h-28 bg-surface-container-lowest rounded-lg p-4 space-y-2">
+<div class="h-4 w-24 bg-surface-container-high rounded"></div>
+<div class="h-8 w-16 bg-surface-container-high rounded"></div>
+</div>
+</div>
+<!-- Table Skeleton -->
+<div class="rounded-lg bg-surface-container-lowest p-space-md shadow-sm space-y-3">
+<div class="h-6 w-48 bg-surface-container-high rounded"></div>
+<div class="h-12 bg-surface-container-high rounded"></div>
+<div class="h-12 bg-surface-container-high rounded"></div>
+<div class="h-12 bg-surface-container-high rounded"></div>
+<div class="h-12 bg-surface-container-high rounded"></div>
+</div>
+</div>
+<!-- STATE 3: EMPTY STATE CONTAINER -->
+<div class="hidden w-full flex flex-col items-center justify-center p-space-xl bg-surface-container-lowest rounded-lg shadow-sm text-center min-h-[440px]" id="state-empty">
+<div class="w-20 h-20 rounded-full bg-surface-container-low flex items-center justify-center mb-space-md text-outline">
+<span class="material-symbols-outlined text-[42px]">auto_stories</span>
+</div>
+<span class="px-3 py-1 rounded bg-surface-container text-primary font-code-formula text-label-sm font-semibold mb-space-xs">MAT201 • Modul Belum Terbit</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Belum Ada Materi atau Tugas Kuliah yang Dipublikasikan</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mt-space-xs">
+      Ruang perkuliahan ini baru dibuat untuk Tahun Akademik 2024/2025 Semester Genap. Mulai dengan mengunggah RPS silabus, diktat ajar, atau jadwal pertemuan perdana.
+    </p>
+<div class="mt-space-lg flex flex-wrap items-center justify-center gap-space-sm">
+<button class="px-5 py-2.5 rounded-lg bg-primary text-on-primary font-title-sm text-title-sm font-semibold flex items-center gap-2 hover:bg-primary-container transition shadow-sm" onclick="setScreenState('data-available')">
+<span class="material-symbols-outlined text-[18px]">upload_file</span>
+<span>+ Unggah Materi Pertama</span>
+</button>
+<button class="px-4 py-2.5 rounded-lg bg-surface-container text-on-surface font-title-sm text-title-sm font-semibold hover:bg-surface-container-high transition" onclick="syncWithGAS()">
+        Impor dari Google Classroom
+      </button>
+</div>
+</div>
+<!-- STATE 4: ERROR STATE CONTAINER (GAS TIMEOUT / SYNC ISSUE) -->
+<div class="hidden w-full flex flex-col items-center justify-center p-space-xl bg-surface-container-lowest rounded-lg shadow-sm text-center min-h-[440px]" id="state-error">
+<div class="w-20 h-20 rounded-full bg-error-container text-on-error-container flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[42px]">cloud_off</span>
+</div>
+<div class="flex items-center gap-2 mb-space-xs">
+<span class="px-2 py-0.5 rounded bg-error/10 text-error font-code-formula text-label-sm font-bold uppercase">HTTP 504 / Gas Lock Timeout</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Gagal Menyinkronkan Data dari Google Sheets Spreadsheet</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-lg mt-space-xs">
+      Layanan Google Apps Script mengalami batas waktu tunggu (GAS execution timeout 30s) atau koneksi spreadsheet terkunci karena sedang diakses oleh proses batch lain.
+    </p>
+<!-- Error Code Console Box -->
+<div class="mt-space-md p-space-sm bg-surface-container-low rounded-lg font-code-formula text-code-formula text-left max-w-lg w-full">
+<span class="text-error font-bold">Error Stack:</span> GAS_ERR_CONNECTION_TIMEOUT: Exceeded memory/execution quota for MAT201_Genap25_DB at endpoint getCourseWorkspace().
+    </div>
+<div class="mt-space-lg flex items-center gap-space-sm">
+<button class="px-5 py-2.5 rounded-lg bg-primary text-on-primary font-title-sm text-title-sm font-semibold flex items-center gap-2 hover:bg-primary-container transition shadow-sm" onclick="setScreenState('data-available')">
+<span class="material-symbols-outlined text-[18px]">sync</span>
+<span>Coba Sinkronkan Ulang</span>
+</button>
+<button class="px-4 py-2.5 rounded-lg bg-surface-container text-on-surface font-title-sm text-title-sm font-semibold hover:bg-surface-container-high transition" onclick="alert('Membuka dokumentasi integrasi Google Apps Script LMS')">
+        Lihat Log Status API
+      </button>
+</div>
+</div>
+<!-- Google Apps Script Schema Badge Drawer -->
+<div class="mt-space-lg p-space-md bg-surface-container-lowest rounded-lg shadow-sm">
+<div class="flex items-center justify-between cursor-pointer select-none" onclick="toggleGasSchemaDrawer()">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-secondary">database</span>
+<span class="font-title-sm text-title-sm font-bold text-primary">Skema Backend Google Apps Script (GAS) • MAT201</span>
+<span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 font-code-formula text-[11px] font-semibold">Active Hook</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span id="gas-toggle-text">Tampilkan Rincian Tabel</span>
+<span class="material-symbols-outlined text-[18px]" id="gas-toggle-icon">expand_more</span>
+</div>
+</div>
+<div class="hidden mt-space-md pt-space-md border-t border-surface-container-high space-y-space-sm" id="gas-schema-details">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Fungsi eksekusi controller: <code class="font-code-formula text-primary font-bold">google.script.run.withSuccessHandler(renderWorkspace).getCourseWorkspace('MAT201')</code>
+</p>
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 text-label-sm font-code-formula">
+<div class="p-2 rounded bg-surface-container-low">
+<div class="font-bold text-primary">Tab: Courses</div>
+<div class="text-[11px] text-on-surface-variant mt-0.5">course_id, title, sks, sks_type, semester</div>
+</div>
+<div class="p-2 rounded bg-surface-container-low">
+<div class="font-bold text-primary">Tab: Materials</div>
+<div class="text-[11px] text-on-surface-variant mt-0.5">mat_id, week_no, title, drive_url, downloads</div>
+</div>
+<div class="p-2 rounded bg-surface-container-low">
+<div class="font-bold text-primary">Tab: Assignments</div>
+<div class="text-[11px] text-on-surface-variant mt-0.5">assign_id, title, deadline, max_score, weight</div>
+</div>
+<div class="p-2 rounded bg-surface-container-low">
+<div class="font-bold text-primary">Tab: Submissions</div>
+<div class="text-[11px] text-on-surface-variant mt-0.5">sub_id, nim, assign_id, file_url, score, graded_at</div>
+</div>
+<div class="p-2 rounded bg-surface-container-low">
+<div class="font-bold text-primary">Tab: Grades</div>
+<div class="text-[11px] text-on-surface-variant mt-0.5">nim, course_id, t1, t2, t3, t4, kuis1, uts, uas</div>
+</div>
+<div class="p-2 rounded bg-surface-container-low">
+<div class="font-bold text-primary">Tab: Attendance</div>
+<div class="text-[11px] text-on-surface-variant mt-0.5">session_no, nim, timestamp, qr_code_hash, status</div>
+</div>
+</div>
+</div>
+</div>
+<!-- MODAL: Presensi QR Code Generator Modal -->
+<div class="fixed inset-0 z-50 bg-on-surface/50 backdrop-blur-sm hidden flex items-center justify-center p-4" id="attendance-modal">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg max-w-md w-full shadow-2xl space-y-space-md relative">
+<div class="flex items-center justify-between">
+<div>
+<span class="px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-code-formula text-[11px] font-bold">MAT201 • Sesi 08</span>
+<h3 class="font-title-md text-title-md font-bold text-primary mt-1">Presensi QR Dinamis Kelas A &amp; C</h3>
+</div>
+<button class="p-1 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition" onclick="closeAttendanceModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="p-space-md bg-surface-container-low rounded-lg flex flex-col items-center justify-center text-center">
+<!-- SVG Vector QR Code Replica -->
+<div class="p-3 bg-white rounded-lg shadow-sm">
+<svg class="w-48 h-48 text-on-surface" fill="currentColor" viewbox="0 0 100 100">
+<rect fill="currentColor" height="30" width="30" x="0" y="0"></rect>
+<rect fill="#ffffff" height="22" width="22" x="4" y="4"></rect>
+<rect fill="currentColor" height="14" width="14" x="8" y="8"></rect>
+<rect fill="currentColor" height="30" width="30" x="70" y="0"></rect>
+<rect fill="#ffffff" height="22" width="22" x="74" y="4"></rect>
+<rect fill="currentColor" height="14" width="14" x="78" y="8"></rect>
+<rect fill="currentColor" height="30" width="30" x="0" y="70"></rect>
+<rect fill="#ffffff" height="22" width="22" x="4" y="74"></rect>
+<rect fill="currentColor" height="14" width="14" x="8" y="78"></rect>
+<!-- Pattern mock elements -->
+<rect fill="currentColor" height="6" width="6" x="36" y="6"></rect>
+<rect fill="currentColor" height="6" width="8" x="46" y="14"></rect>
+<rect fill="currentColor" height="14" width="6" x="58" y="6"></rect>
+<rect fill="currentColor" height="12" width="12" x="34" y="34"></rect>
+<rect fill="currentColor" height="12" width="12" x="54" y="34"></rect>
+<rect fill="currentColor" height="6" width="16" x="42" y="52"></rect>
+<rect fill="currentColor" height="8" width="8" x="72" y="72"></rect>
+<rect fill="currentColor" height="8" width="8" x="86" y="86"></rect>
+<rect fill="currentColor" height="6" width="6" x="72" y="86"></rect>
+<rect fill="currentColor" height="14" width="12" x="34" y="74"></rect>
+<rect fill="currentColor" height="18" width="10" x="52" y="74"></rect>
+</svg>
+</div>
+<p class="font-code-formula text-code-formula text-primary font-bold mt-space-sm tracking-widest">TOKEN: KMV-8821-GENAP25</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Kode QR diperbarui otomatis setiap 45 detik untuk mencegah kecurangan kehadiran.</p>
+</div>
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Tercatat Hadir: <strong class="text-emerald-800">128</strong> / 138 Mahasiswa</span>
+<button class="text-primary font-semibold hover:underline flex items-center gap-1" onclick="alert('Kode QR diperbarui')">
+<span class="material-symbols-outlined text-[14px]">refresh</span> Refresh Token
+        </button>
+</div>
+<button class="w-full py-2 bg-primary text-on-primary rounded-lg font-title-sm text-title-sm font-semibold hover:bg-primary-container transition" onclick="closeAttendanceModal()">
+        Tutup Jendela Presensi
+      </button>
+</div>
+</div>
+<!-- Inline Micro-interactions Script -->
+<script>
+    // State switcher function for evaluation demo
+    function setScreenState(state) {
+      const states = ['data-available', 'loading', 'empty', 'error'];
+      states.forEach(s => {
+        const el = document.getElementById('state-' + s);
+        if (el) el.classList.add('hidden');
+      });
+
+      const activeEl = document.getElementById('state-' + state);
+      if (activeEl) activeEl.classList.remove('hidden');
+
+      // Update button styling in simulator bar
+      const btns = document.querySelectorAll('.state-pill-btn');
+      btns.forEach(b => {
+        b.className = 'state-pill-btn flex items-center gap-1.5 px-3 py-1 text-label-sm font-semibold rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all';
+      });
+      
+      const activeBtn = document.getElementById('btn-state-' + (state === 'data-available' ? 'data' : state));
+      if (activeBtn) {
+        activeBtn.className = 'state-pill-btn flex items-center gap-1.5 px-3 py-1 text-label-sm font-semibold rounded-lg bg-primary text-on-primary shadow-sm transition-all';
+      }
+    }
+
+    // Tab Switcher Function
+    function switchTab(tabId) {
+      // Hide all tab contents
+      const panels = document.querySelectorAll('.workspace-panel');
+      panels.forEach(p => p.classList.add('hidden'));
+
+      // Show selected panel
+      const targetPanel = document.getElementById('tab-content-' + tabId);
+      if (targetPanel) {
+        targetPanel.classList.remove('hidden');
+      }
+
+      // Reset tab button states
+      const tabBtns = document.querySelectorAll('.workspace-tab');
+      tabBtns.forEach(b => {
+        b.className = 'workspace-tab px-4 py-2.5 rounded-lg font-title-sm text-title-sm font-semibold transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low';
+      });
+
+      // Highlight active tab
+      const activeBtn = document.getElementById('tab-nav-' + tabId);
+      if (activeBtn) {
+        activeBtn.className = 'workspace-tab px-4 py-2.5 rounded-lg font-title-sm text-title-sm font-semibold transition-all bg-primary-container text-on-primary shadow-sm';
+      }
+    }
+
+    // Modal controls
+    function openAttendanceModal() {
+      const modal = document.getElementById('attendance-modal');
+      if (modal) modal.classList.remove('hidden');
+    }
+    function closeAttendanceModal() {
+      const modal = document.getElementById('attendance-modal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    // Trigger dummy quick action alert
+    function triggerQuickAction(type) {
+      alert('Membuka dialog: Unggah ' + type + ' Baru untuk Mata Kuliah MAT201.');
+    }
+
+    // Google Apps Script Sync Simulation
+    function syncWithGAS() {
+      const icon = document.getElementById('sync-icon');
+      if (icon) icon.classList.add('animate-spin');
+      setTimeout(() => {
+        if (icon) icon.classList.remove('animate-spin');
+        alert('Sinkronisasi Berhasil!\n138 Data Mahasiswa & Nilai Terkini MAT201 disinkronkan ke Spreadsheet Google Drive.');
+      }, 900);
+    }
+
+    // Grade saving handlers
+    function saveSingleGrade(nim, studentName) {
+      const input = document.getElementById('grade-input-' + nim);
+      const score = input ? input.value : '';
+      if (!score) {
+        alert('Harap masukkan angka nilai antara 0-100 untuk ' + studentName);
+        return;
+      }
+      alert('Nilai untuk ' + studentName + ' (' + nim + ') berhasil disimpan: ' + score + '\nData langsung dikirim via google.script.run ke sheet Submissions.');
+    }
+
+    function saveAllPendingGrades() {
+      alert('Menyimpan 38 nilai tugas ke Google Sheets... Semua perubahan berhasil disinkronkan!');
+    }
+
+    // Developer Schema drawer toggle
+    function toggleGasSchemaDrawer() {
+      const drawer = document.getElementById('gas-schema-details');
+      const text = document.getElementById('gas-toggle-text');
+      const icon = document.getElementById('gas-toggle-icon');
+      if (drawer.classList.contains('hidden')) {
+        drawer.classList.remove('hidden');
+        text.innerText = 'Sembunyikan Rincian Tabel';
+        icon.innerText = 'expand_less';
+      } else {
+        drawer.classList.add('hidden');
+        text.innerText = 'Tampilkan Rincian Tabel';
+        icon.innerText = 'expand_more';
+      }
+    }
+
+    // Announcement dummy post
+    function publishAnnouncementNotice() {
+      alert('Pengumuman baru telah berhasil diterbitkan dan notifikasi telah dikirimkan ke 138 email mahasiswa terdaftar.');
+    }
+
+    function exportToSheetsModal() {
+      alert('Menyiapkan file ekspor Buku Nilai (KHS) MAT201 ke format spreadsheet .XLSX / Google Sheets...');
+    }
+
+    function openGradingModal(name, nim, task) {
+      alert('Membuka penilai PDF: ' + task + '\nMahasiswa: ' + name + ' (' + nim + ')');
+    }
+
+    // Submissions filtering
+    function filterSubmissionsClass(cls) {
+      const btns = document.querySelectorAll('.sub-class-btn');
+      btns.forEach(b => {
+        b.className = 'sub-class-btn px-3 py-1 text-label-sm font-semibold rounded-lg text-on-surface-variant hover:text-on-surface';
+      });
+      const active = document.getElementById('btn-sub-' + cls);
+      if (active) active.className = 'sub-class-btn px-3 py-1 text-label-sm font-semibold rounded-lg bg-primary text-on-primary';
+    }
+
+    function filterSubmissionsStatus(status) {
+      // Logic placeholder for visual filtering
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low py-space-md px-space-lg border-t border-surface-container-high"><div class="w-full flex flex-col sm:flex-row items-center justify-between gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><div>© 2025 <span class="font-semibold text-on-surface">Departemen Matematika FMIPA</span>. Hak Cipta Dilindungi Undang-Undang.</div><div class="flex items-center gap-space-md font-code-formula text-code-formula"><span>Portal Akademik Dosen</span><span>Versi 3.4.2 (Build 2025.2-LMS)</span></div></div></footer></div></body></html>
